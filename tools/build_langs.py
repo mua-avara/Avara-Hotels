@@ -23,7 +23,7 @@ import json
 import os
 import re
 
-SITE = "https://mua-avara.github.io/Avara-Hotels/"  # at launch: "https://YOUR-DOMAIN/"
+SITE = "https://avarahotels.mv/"
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 

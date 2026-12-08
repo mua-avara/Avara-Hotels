@@ -3,4 +3,4 @@ Disallow: /
 # Preview only. At launch replace with:
 # User-agent: *
 # Allow: /
-# Sitemap: https://YOUR-DOMAIN/sitemap.xml
+# Sitemap: https://avarahotels.mv/sitemap.xml
