@@ -10,6 +10,9 @@ images/           photos (WebP)
 media/hero-av1.mp4 hero video, AV1 (smaller, modern browsers)
 media/hero.mp4    hero video, H.264 fallback
 robots.txt        blocks search engines while this is a preview
+de/ zh/ ru/ it/   language pages, generated from index.html (do not edit)
+sitemap.xml       generated, lists every language
+tools/build_langs.py  builds the language pages, SEO tags and sitemap
 .nojekyll         tells GitHub Pages to serve files as they are
 _archive/         the old single-file version (not published, ignored by Git)
 ```
@@ -39,9 +42,15 @@ Then open http://localhost:8000.
 
 All paths are relative, so the site works under that sub-path and on a custom domain.
 
+## Languages and SEO
+
+`index.html` is the English page and the only one you edit. `python3 tools/build_langs.py` (run by `tools/bust.sh`) writes `de/`, `zh/`, `ru/` and `it/` with the text already translated from the dictionary in `js/main.js`, adds canonical, hreflang and social sharing tags, and writes `sitemap.xml`. Choosing a language opens that language's address.
+
 ## At launch
 
-- Remove `<meta name="robots" content="noindex, nofollow">` from `index.html`.
+- In `tools/build_langs.py`, set `SITE` to the real domain and run `./tools/bust.sh`.
+
+- Remove `<meta name="robots" content="noindex, nofollow">` from `index.html`, then run `./tools/bust.sh` so the language pages lose it too.
 - Replace `robots.txt` with the commented "at launch" version inside it.
 - Add the custom domain under Settings → Pages (this creates a `CNAME` file).
 

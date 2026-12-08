@@ -361,15 +361,15 @@ document.querySelectorAll('[aria-label]').forEach(function(e){if(e.classList.con
 var cur=document.getElementById('langCur');LANGS.forEach(function(l){if(l[0]===LANG&&cur)cur.textContent=l[1]});
 document.querySelectorAll('#langList [data-l]').forEach(function(b){b.setAttribute('aria-selected',b.dataset.l===LANG)});
 document.dispatchEvent(new CustomEvent('langchange',{detail:LANG}))}
-window.setLang=function(l){LANG=l;ls('avara-lang',l);apply()};
+var PL=document.documentElement.getAttribute('data-lang')||'en';
+window.setLang=function(l){ls('avara-lang',l);if(l!==PL)location.href=(PL==='en'?'':'../')+(l==='en'?'':l+'/')+location.hash};
 var bt=document.getElementById('langBtn'),ul=document.getElementById('langList');
 function openL(o){ul.hidden=!o;bt.setAttribute('aria-expanded',o)}
 bt.addEventListener('click',function(e){e.stopPropagation();openL(ul.hidden)});
 ul.addEventListener('click',function(e){var b=e.target.closest('[data-l]');if(!b)return;window.setLang(b.dataset.l);openL(false);bt.focus()});
 document.addEventListener('click',function(){if(!ul.hidden)openL(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!ul.hidden){openL(false);bt.focus()}});
-var q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1],sv=q||ls('avara-lang');
-if(sv&&sv!=='en'&&DICT.t[sv]){LANG=sv;apply()}
+if(PL!=='en'&&DICT.t[PL]){LANG=PL;ls('avara-lang',PL);apply()}
 })();
 
 ;

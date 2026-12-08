@@ -6,3 +6,5 @@ for f in css/style.css js/main.js; do
   h=$(shasum "$f" | cut -c1-8)
   perl -pi -e "s{\Q$f\E(\?v=[0-9a-f]+)?\"}{$f?v=$h\"}g" index.html
 done
+# Rebuild the language pages, SEO tags and sitemap from index.html
+python3 tools/build_langs.py
