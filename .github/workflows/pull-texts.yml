@@ -1,0 +1,46 @@
+# Brings the website texts published in AVARA OS into this site as a pull request.
+# Nothing goes live until someone merges that pull request.
+name: Website texts from AVARA OS
+
+on:
+  workflow_dispatch: # "Run workflow" button on the Actions tab
+  schedule:
+    - cron: '0 1 * * *' # every day at 06:00 Maldives time
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: pull-texts
+
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch the published texts
+        env:
+          AVARA_OS_URL: https://atxsgiufzlzhktbgyqcf.supabase.co
+          # Publishable key: made to be public. It can only read texts that are already published.
+          AVARA_OS_KEY: sb_publishable_e5VDPgFNwXS3hGrJjYSHEw_Lbt2xfOj
+        run: node tools/pull-texts.mjs --summary "$RUNNER_TEMP/summary.md"
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "Nothing to bring in."; exit 0; fi
+          branch=texts/from-avara-os
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git commit -am "Website texts from AVARA OS"
+          git push --force origin "$branch"
+          { cat "$RUNNER_TEMP/summary.md"; echo; echo "Merging this pull request puts these texts on the live site."; } > "$RUNNER_TEMP/body.md"
+          if [ -n "$(gh pr list --head "$branch" --state open --json number --jq '.[0].number')" ]; then
+            gh pr edit "$branch" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --base main --head "$branch" --title "Website texts from AVARA OS" --body-file "$RUNNER_TEMP/body.md"
+          fi

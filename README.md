@@ -9,10 +9,21 @@ js/main.js        all scripts (routing, i18n dictionary, booking popup, map)
 images/           photos (WebP)
 media/hero-av1.mp4 hero video, AV1 (smaller, modern browsers)
 media/hero.mp4    hero video, H.264 fallback
+tools/            bust.sh (cache stamps), pull-texts.mjs (texts from AVARA OS)
 robots.txt        blocks search engines while this is a preview
 .nojekyll         tells GitHub Pages to serve files as they are
 _archive/         the old single-file version (not published, ignored by Git)
 ```
+
+## Texts come from AVARA OS
+
+Website texts and their translations are edited and approved in AVARA OS (staff console, Website
+texts). Every morning, and whenever someone presses "Run workflow" on the Actions tab, the
+"Website texts from AVARA OS" workflow brings the published texts into `index.html` and the
+dictionary in `js/main.js`, and opens a pull request. Merging it puts the texts live.
+
+`tools/site-texts.json` records the texts as last brought in. Do not edit it by hand. A new text
+added in AVARA OS still needs a place on the page: the pull request lists any such text.
 
 ## Preview locally
 
