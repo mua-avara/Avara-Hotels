@@ -1,0 +1,2110 @@
+{
+ "site": "avara-sands",
+ "note": "Written by tools/pull-texts.mjs. Do not edit by hand.",
+ "texts": {
+  "awards.award-name": {
+   "dict": "t",
+   "en": "Award name",
+   "de": "Name der Auszeichnung",
+   "zh": "奖项名称",
+   "ru": "Название награды",
+   "it": "Nome del premio"
+  },
+  "awards.awarding-organisation-year": {
+   "dict": "t",
+   "en": "Awarding organisation · Year",
+   "de": "Verleihende Organisation · Jahr",
+   "zh": "颁奖机构 · 年份",
+   "ru": "Организация · Год",
+   "it": "Ente assegnatario · Anno"
+  },
+  "awards.awards-and-recognition": {
+   "dict": "t",
+   "en": "Awards and recognition",
+   "de": "Auszeichnungen und Anerkennung",
+   "zh": "奖项与荣誉",
+   "ru": "Награды и признание",
+   "it": "Premi e riconoscimenti"
+  },
+  "awards.placeholder": {
+   "dict": "t",
+   "en": "Placeholder",
+   "de": "Platzhalter",
+   "zh": "占位",
+   "ru": "Заглушка",
+   "it": "Segnaposto"
+  },
+  "awards.space-for-the-awards-and-ratings-avara-sands-ear": {
+   "dict": "t",
+   "en": "Space for the awards and ratings Avara Sands earns from booking sites and international organisations.",
+   "de": "Raum für die Auszeichnungen und Bewertungen, die Avara Sands von Buchungsportalen und internationalen Organisationen erhält.",
+   "zh": "此处将展示 Avara Sands 从订房网站和国际机构获得的奖项与评分。",
+   "ru": "Здесь будут награды и рейтинги, которые Avara Sands получает от сайтов бронирования и международных организаций.",
+   "it": "Spazio per i premi e le valutazioni che Avara Sands riceve dai siti di prenotazione e dalle organizzazioni internazionali."
+  },
+  "contact.email": {
+   "dict": "t",
+   "en": "Email",
+   "de": "E-Mail",
+   "zh": "邮箱",
+   "ru": "Почта",
+   "it": "Email"
+  },
+  "contact.email-us": {
+   "dict": "t",
+   "en": "Email us",
+   "de": "Per E-Mail schreiben",
+   "zh": "发送邮件",
+   "ru": "Написать на почту",
+   "it": "Scrivici via email"
+  },
+  "contact.find-us": {
+   "dict": "t",
+   "en": "Find us",
+   "de": "So finden Sie uns",
+   "zh": "找到我们",
+   "ru": "Как нас найти",
+   "it": "Dove siamo"
+  },
+  "contact.message-us-on-whatsapp-or-write-by-email-tell-us": {
+   "dict": "t",
+   "en": "Message us on WhatsApp or write by email. Tell us your dates, the room you prefer and any activities you would like.",
+   "de": "Schreiben Sie uns über WhatsApp oder per E-Mail. Nennen Sie uns Ihre Daten, das gewünschte Zimmer und gewünschte Aktivitäten.",
+   "zh": "通过 WhatsApp 或电子邮件联系我们，告知日期、心仪房型和想参加的活动。",
+   "ru": "Напишите нам в WhatsApp или на почту. Укажите даты, предпочтительный номер и желаемые занятия.",
+   "it": "Scrivici su WhatsApp o via email. Indica le date, la camera preferita e le attività che desideri."
+  },
+  "contact.plan-your-stay": {
+   "dict": "t",
+   "en": "Plan your stay",
+   "de": "Planen Sie Ihren Aufenthalt",
+   "zh": "规划您的住宿",
+   "ru": "Спланируйте своё пребывание",
+   "it": "Pianifica il tuo soggiorno"
+  },
+  "contact.send-us-your-dates-and-we-will-help-plan-every-p": {
+   "dict": "t",
+   "en": "Send us your dates and we will help plan every part of your stay.",
+   "de": "Senden Sie uns Ihre Reisedaten, und wir helfen Ihnen, jeden Teil Ihres Aufenthalts zu planen.",
+   "zh": "请告诉我们您的日期，我们将协助规划住宿的每一个环节。",
+   "ru": "Пришлите нам даты, и мы поможем спланировать каждую часть вашего пребывания.",
+   "it": "Inviaci le tue date e ti aiuteremo a pianificare ogni parte del tuo soggiorno."
+  },
+  "contact.whatsapp-us": {
+   "dict": "t",
+   "en": "WhatsApp us",
+   "de": "Per WhatsApp schreiben",
+   "zh": "WhatsApp 联系",
+   "ru": "Написать в WhatsApp",
+   "it": "Scrivici su WhatsApp"
+  },
+  "dining.fresh-catch-island-spices-and-long-lazy-meals-by": {
+   "dict": "t",
+   "en": "Fresh catch, island spices and long, lazy meals by the sea. Our all-day restaurant and beach club, from first coffee to dinner under the stars.",
+   "de": "Fangfrischer Fisch, Inselgewürze und lange, entspannte Mahlzeiten am Meer. Unser ganztägiges Restaurant und Beach Club, vom ersten Kaffee bis zum Abendessen unter den Sternen.",
+   "zh": "鲜捕海味、岛屿香料，在海边悠长地用餐。我们的全天候餐厅与海滩俱乐部，从清晨的第一杯咖啡到星空下的晚餐。",
+   "ru": "Свежий улов, островные специи и долгие неспешные трапезы у моря. Наш ресторан и пляжный клуб работают весь день — от первого кофе до ужина под звёздами.",
+   "it": "Pesce fresco, spezie dell'isola e lunghi pasti senza fretta in riva al mare. Il nostro ristorante e beach club aperto tutto il giorno, dal primo caffè alla cena sotto le stelle."
+  },
+  "dining.see-the-menu": {
+   "dict": "t",
+   "en": "See the menu",
+   "de": "Menü ansehen",
+   "zh": "查看菜单",
+   "ru": "Смотреть меню",
+   "it": "Vedi il menu"
+  },
+  "explore.discover-more": {
+   "dict": "t",
+   "en": "Discover more",
+   "de": "Mehr entdecken",
+   "zh": "了解更多",
+   "ru": "Узнать больше",
+   "it": "Scopri di più"
+  },
+  "explore.island-days-sandbanks-and-slow-evenings-in-haa-a": {
+   "dict": "t",
+   "en": "Island days, sandbanks and slow evenings in Haa Alif, the far north of the Maldives.",
+   "de": "Inseltage, Sandbänke und ruhige Abende in Haa Alif, dem hohen Norden der Malediven.",
+   "zh": "在马尔代夫最北端的哈阿里夫环礁，享受海岛时光、沙洲与悠然的夜晚。",
+   "ru": "Островные дни, песчаные отмели и неспешные вечера в Хаа-Алифу, на самом севере Мальдив.",
+   "it": "Giornate sull'isola, banchi di sabbia e serate lente a Haa Alif, l'estremo nord delle Maldive."
+  },
+  "explore.local-island-life": {
+   "dict": "t",
+   "en": "Local island life",
+   "de": "Lokales Inselleben",
+   "zh": "当地岛屿生活",
+   "ru": "Местная островная жизнь",
+   "it": "Vita locale sull'isola"
+  },
+  "explore.ocean-days": {
+   "dict": "t",
+   "en": "Ocean days",
+   "de": "Tage am Meer",
+   "zh": "海上时光",
+   "ru": "Дни на океане",
+   "it": "Giornate sull'oceano"
+  },
+  "explore.slow-evenings": {
+   "dict": "t",
+   "en": "Slow evenings",
+   "de": "Gemächliche Abende",
+   "zh": "悠然夜晚",
+   "ru": "Неспешные вечера",
+   "it": "Serate lente"
+  },
+  "explore.snorkel-the-reef-picnic-on-a-sandbank-and-swim-i": {
+   "dict": "t",
+   "en": "Snorkel the reef, picnic on a sandbank and swim in water every shade of blue.",
+   "de": "Schnorcheln Sie am Riff, machen Sie ein Picknick auf der Sandbank und schwimmen Sie in Wasser in allen Blautönen.",
+   "zh": "在珊瑚礁浮潜，在沙洲野餐，畅游在深浅各异的蓝色海水中。",
+   "ru": "Ныряйте с маской у рифа, устраивайте пикник на песчаной косе и плавайте в воде всех оттенков синего.",
+   "it": "Fai snorkeling sulla barriera, un picnic su un banco di sabbia e nuota in acque di ogni sfumatura di blu."
+  },
+  "explore.stroll-sandy-lanes-meet-the-people-of-hoarafushi": {
+   "dict": "t",
+   "en": "Stroll sandy lanes, meet the people of Hoarafushi and see everyday island life up close.",
+   "de": "Schlendern Sie durch sandige Gassen, lernen Sie die Menschen von Hoarafushi kennen und erleben Sie den Inselalltag hautnah.",
+   "zh": "漫步沙土小巷，结识霍拉富希的居民，近距离感受日常的海岛生活。",
+   "ru": "Прогуляйтесь по песчаным улочкам, познакомьтесь с жителями Хоарафуши и увидьте повседневную жизнь острова вблизи.",
+   "it": "Passeggia per i vicoli di sabbia, incontra gli abitanti di Hoarafushi e scopri da vicino la vita quotidiana sull'isola."
+  },
+  "explore.the-north-is-still-unwritten": {
+   "dict": "t",
+   "en": "The north is still unwritten",
+   "de": "Der Norden ist noch ungeschrieben",
+   "zh": "北部，尚待书写",
+   "ru": "Север ещё не написан",
+   "it": "Il nord è ancora da scrivere"
+  },
+  "explore.the-north-is-still-unwritten-2": {
+   "dict": "h",
+   "en": "The north is still <em>unwritten</em>",
+   "de": "Der Norden ist noch <em>ungeschrieben</em>",
+   "zh": "北部，尚待<em>书写</em>",
+   "ru": "Север ещё <em>не написан</em>",
+   "it": "Il nord è ancora <em>da scrivere</em>"
+  },
+  "explore.watch-the-sky-turn-gold-then-dine-with-your-toes": {
+   "dict": "t",
+   "en": "Watch the sky turn gold, then dine with your toes in the sand.",
+   "de": "Sehen Sie zu, wie der Himmel golden wird, und speisen Sie dann mit den Füßen im Sand.",
+   "zh": "看天空染成金色，再赤足踩着沙滩用餐。",
+   "ru": "Наблюдайте, как небо становится золотым, а затем ужинайте, зарывшись ногами в песок.",
+   "it": "Guarda il cielo farsi dorato, poi cena con i piedi nella sabbia."
+  },
+  "footer.copyright-2026-avara-hotels": {
+   "dict": "t",
+   "en": "Copyright 2026 Avara Hotels",
+   "de": "Copyright 2026 Avara Hotels",
+   "zh": "版权所有 2026 Avara Hotels",
+   "ru": "© 2026 Avara Hotels",
+   "it": "Copyright 2026 Avara Hotels"
+  },
+  "footer.follow-us": {
+   "dict": "t",
+   "en": "Follow us",
+   "de": "Folgen Sie uns",
+   "zh": "关注我们",
+   "ru": "Подписывайтесь",
+   "it": "Seguici"
+  },
+  "footer.rooms": {
+   "dict": "t",
+   "en": "Rooms",
+   "de": "Zimmer",
+   "zh": "客房",
+   "ru": "Номера",
+   "it": "Camere"
+  },
+  "getting-here.about-45-min": {
+   "dict": "t",
+   "en": "About 45 min",
+   "de": "Etwa 45 Min.",
+   "zh": "约 45 分钟",
+   "ru": "Около 45 мин",
+   "it": "Circa 45 min"
+  },
+  "getting-here.alcohol": {
+   "dict": "t",
+   "en": "Alcohol",
+   "de": "Alkohol",
+   "zh": "酒精",
+   "ru": "Алкоголь",
+   "it": "Alcol"
+  },
+  "getting-here.alcohol-is-prohibited-on-local-islands-fresh-jui": {
+   "dict": "t",
+   "en": "Alcohol is prohibited on local islands. Fresh juices, coffee and tea are easy to find, and we are happy to point you to good ones.",
+   "de": "Alkohol ist auf lokalen Inseln verboten. Frische Säfte, Kaffee und Tee sind leicht zu finden, und wir empfehlen gern gute Adressen.",
+   "zh": "当地居民岛上禁止饮酒。鲜榨果汁、咖啡和茶随处可得，我们乐意为您推荐好去处。",
+   "ru": "На местных островах алкоголь запрещён. Свежие соки, кофе и чай найти легко, и мы с радостью подскажем, где лучше.",
+   "it": "Sulle isole locali l'alcol è vietato. Succhi freschi, caffè e tè si trovano facilmente e ti indicheremo i migliori."
+  },
+  "getting-here.avara-sands": {
+   "dict": "t",
+   "en": "Avara Sands",
+   "de": "Avara Sands",
+   "zh": "Avara Sands",
+   "ru": "Avara Sands",
+   "it": "Avara Sands"
+  },
+  "getting-here.avara-sands-sits-on-a-local-island-so-a-few-simp": {
+   "dict": "t",
+   "en": "Avara Sands sits on a local island, so a few simple customs make your stay smoother for you and for your neighbours.",
+   "de": "Avara Sands liegt auf einer lokalen Insel. Ein paar einfache Gepflogenheiten machen den Aufenthalt für Sie und Ihre Nachbarn angenehmer.",
+   "zh": "Avara Sands 位于当地居民岛，了解几条简单的习俗，会让您和邻里都更自在。",
+   "ru": "Avara Sands находится на местном острове, поэтому несколько простых правил сделают пребывание комфортнее для вас и ваших соседей.",
+   "it": "Avara Sands si trova su un'isola locale: alcune semplici usanze rendono il soggiorno più sereno per te e per i vicini."
+  },
+  "getting-here.by-vehicle-10-min": {
+   "dict": "t",
+   "en": "By vehicle · 10 min",
+   "de": "Mit dem Fahrzeug · 10 Min.",
+   "zh": "乘车 · 10 分钟",
+   "ru": "На авто · 10 мин",
+   "it": "In auto · 10 min"
+  },
+  "getting-here.check-in-and-check-out": {
+   "dict": "t",
+   "en": "Check-in and check-out",
+   "de": "An- und Abreise",
+   "zh": "入住与退房",
+   "ru": "Заезд и выезд",
+   "it": "Check-in e check-out"
+  },
+  "getting-here.check-in-is-from-2-00-pm-and-check-out-is-by-12": {
+   "dict": "t",
+   "en": "Check-in is from 2:00 PM and check-out is by 12:00 noon. Need an earlier arrival or later departure? Ask us and we will do our best.",
+   "de": "Check-in ab 14:00 Uhr, Check-out bis 12:00 Uhr mittags. Früher anreisen oder später abreisen? Fragen Sie uns, wir tun unser Bestes.",
+   "zh": "入住时间为下午 2:00 起，退房时间为中午 12:00 前。需要提前入住或延迟退房？请告诉我们，我们会尽力安排。",
+   "ru": "Заезд с 14:00, выезд до 12:00. Нужен ранний заезд или поздний выезд? Спросите нас, и мы постараемся помочь.",
+   "it": "Check-in dalle 14:00 e check-out entro le 12:00. Serve un arrivo anticipato o una partenza posticipata? Chiedici e faremo del nostro meglio."
+  },
+  "getting-here.domestic-flight-about-45-minutes": {
+   "dict": "t",
+   "en": "Domestic flight, about 45 minutes",
+   "de": "Inlandsflug, ca. 45 Minuten",
+   "zh": "国内航班，约 45 分钟",
+   "ru": "Внутренний рейс, около 45 минут",
+   "it": "Volo interno, circa 45 minuti"
+  },
+  "getting-here.domestic-flights": {
+   "dict": "t",
+   "en": "Domestic flights",
+   "de": "Inlandsflüge",
+   "zh": "国内航班",
+   "ru": "Внутренние рейсы",
+   "it": "Voli interni"
+  },
+  "getting-here.domestic-flights-with-maldivian-take-about-45-mi": {
+   "dict": "t",
+   "en": "Domestic flights with Maldivian take about 45 minutes. They do not run every day, so check the schedule before you book.",
+   "de": "Inlandsflüge mit Maldivian dauern etwa 45 Minuten. Sie verkehren nicht täglich, prüfen Sie daher vor der Buchung den Flugplan.",
+   "zh": "乘坐 Maldivian 的国内航班约 45 分钟。航班并非每天都有，预订前请先查看时刻表。",
+   "ru": "Внутренние рейсы Maldivian занимают около 45 минут. Они выполняются не каждый день, поэтому проверьте расписание перед бронированием.",
+   "it": "I voli interni con Maldivian durano circa 45 minuti. Non sono giornalieri, quindi controlla gli orari prima di prenotare."
+  },
+  "getting-here.dress-code": {
+   "dict": "t",
+   "en": "Dress code",
+   "de": "Kleiderordnung",
+   "zh": "着装",
+   "ru": "Дресс-код",
+   "it": "Abbigliamento"
+  },
+  "getting-here.flight-about-45-min": {
+   "dict": "t",
+   "en": "Flight · about 45 min",
+   "de": "Flug · ca. 45 Min.",
+   "zh": "航班 · 约 45 分钟",
+   "ru": "Перелёт · ок. 45 мин",
+   "it": "Volo · circa 45 min"
+  },
+  "getting-here.flight-from-male": {
+   "dict": "t",
+   "en": "Flight from Malé",
+   "de": "Flug ab Malé",
+   "zh": "从马累起飞",
+   "ru": "Перелёт из Мале",
+   "it": "Volo da Malé"
+  },
+  "getting-here.fly-to-hoarafushi": {
+   "dict": "t",
+   "en": "Fly to Hoarafushi",
+   "de": "Flug nach Hoarafushi",
+   "zh": "飞往霍拉富希",
+   "ru": "Перелёт в Хоарафуши",
+   "it": "Vola a Hoarafushi"
+  },
+  "getting-here.fly-to-male": {
+   "dict": "t",
+   "en": "Fly to Malé",
+   "de": "Flug nach Malé",
+   "zh": "飞往马累",
+   "ru": "Перелёт в Мале",
+   "it": "Vola a Malé"
+  },
+  "getting-here.fly-with-maldivian-from-male-to-hoarafushi-airpo": {
+   "dict": "t",
+   "en": "Fly with Maldivian from Malé to Hoarafushi Airport (HRF).",
+   "de": "Fliegen Sie mit Maldivian von Malé zum Flughafen Hoarafushi (HRF).",
+   "zh": "乘坐 Maldivian 从马累飞往霍拉富希机场 (HRF)。",
+   "ru": "Летите рейсом Maldivian из Мале в аэропорт Хоарафуши (HRF).",
+   "it": "Vola con Maldivian da Malé all'aeroporto di Hoarafushi (HRF)."
+  },
+  "getting-here.guesthouse-essentials": {
+   "dict": "t",
+   "en": "Guesthouse essentials",
+   "de": "Wissenswertes zur Unterkunft",
+   "zh": "住宿须知",
+   "ru": "О проживании",
+   "it": "Informazioni utili"
+  },
+  "getting-here.ha-atoll": {
+   "dict": "t",
+   "en": "Ha Atoll",
+   "de": "Ha-Atoll",
+   "zh": "哈环礁",
+   "ru": "Атолл Ха",
+   "it": "Atollo Ha"
+  },
+  "getting-here.hoarafushi": {
+   "dict": "t",
+   "en": "Hoarafushi",
+   "de": "Hoarafushi",
+   "zh": "霍拉富希",
+   "ru": "Хоарафуши",
+   "it": "Hoarafushi"
+  },
+  "getting-here.hoarafushi-airport": {
+   "dict": "t",
+   "en": "Hoarafushi Airport",
+   "de": "Flughafen Hoarafushi",
+   "zh": "霍拉富希机场",
+   "ru": "Аэропорт Хоарафуши",
+   "it": "Aeroporto di Hoarafushi"
+  },
+  "getting-here.hoarafushi-airport-hrf": {
+   "dict": "t",
+   "en": "Hoarafushi Airport (HRF)",
+   "de": "Flughafen Hoarafushi (HRF)",
+   "zh": "霍拉富希机场 (HRF)",
+   "ru": "Аэропорт Хоарафуши (HRF)",
+   "it": "Aeroporto di Hoarafushi (HRF)"
+  },
+  "getting-here.hoarafushi-has-its-own-airport-hrf-on-the-island": {
+   "dict": "t",
+   "en": "Hoarafushi has its own airport (HRF) on the island. We pick you up by vehicle, and it is about 10 minutes to Avara Sands. Send us your flight details and we will arrange it.",
+   "de": "Hoarafushi hat einen eigenen Flughafen (HRF) auf der Insel. Wir holen Sie mit dem Fahrzeug ab, bis Avara Sands sind es etwa 10 Minuten. Senden Sie uns Ihre Flugdaten, wir organisieren alles.",
+   "zh": "霍拉富希岛上设有自己的机场（HRF）。我们会用车接您，前往 Avara Sands 约 10 分钟。请把航班信息发给我们，我们来安排。",
+   "ru": "На Хоарафуши есть собственный аэропорт (HRF). Мы встретим вас на автомобиле, до Avara Sands около 10 минут. Пришлите данные рейса, и мы всё организуем.",
+   "it": "Hoarafushi ha un proprio aeroporto (HRF) sull'isola. Veniamo a prenderti in auto: ad Avara Sands ci vogliono circa 10 minuti. Inviaci i dettagli del volo e organizziamo tutto."
+  },
+  "getting-here.hoarafushi-hrf": {
+   "dict": "t",
+   "en": "Hoarafushi (HRF)",
+   "de": "Hoarafushi (HRF)",
+   "zh": "霍拉富希 (HRF)",
+   "ru": "Хоарафуши (HRF)",
+   "it": "Hoarafushi (HRF)"
+  },
+  "getting-here.hoarafushi-is-a-local-island-home-to-a-community": {
+   "dict": "t",
+   "en": "Hoarafushi is a local island, home to a community of residents. Away from the beach, wear light clothing that covers your shoulders and knees.",
+   "de": "Hoarafushi ist eine lokale Insel mit einer Gemeinschaft von Bewohnern. Tragen Sie abseits des Strandes leichte Kleidung, die Schultern und Knie bedeckt.",
+   "zh": "霍拉富希是居民岛，岛上生活着当地社区。离开海滩后，请穿着遮盖肩膀和膝盖的轻薄衣物。",
+   "ru": "Хоарафуши — местный остров, где живёт община. Вдали от пляжа носите лёгкую одежду, закрывающую плечи и колени.",
+   "it": "Hoarafushi è un'isola locale, dove vive una comunità. Lontano dalla spiaggia, indossa abiti leggeri che coprano spalle e ginocchia."
+  },
+  "getting-here.hoarafushi-island": {
+   "dict": "t",
+   "en": "Hoarafushi island",
+   "de": "Insel Hoarafushi",
+   "zh": "霍拉富希岛",
+   "ru": "Остров Хоарафуши",
+   "it": "Isola di Hoarafushi"
+  },
+  "getting-here.how-to-get-to-hoarafushi": {
+   "dict": "t",
+   "en": "How to get to Hoarafushi",
+   "de": "So kommen Sie nach Hoarafushi",
+   "zh": "如何前往霍拉富希",
+   "ru": "Как добраться до Хоарафуши",
+   "it": "Come arrivare a Hoarafushi"
+  },
+  "getting-here.how-to-reach-hoarafushi-and-what-to-know-before": {
+   "dict": "t",
+   "en": "How to reach Hoarafushi, and what to know before you stay.",
+   "de": "So erreichen Sie Hoarafushi, und was Sie vor Ihrem Aufenthalt wissen sollten.",
+   "zh": "如何前往霍拉富希，以及入住前须知。",
+   "ru": "Как добраться до Хоарафуши и что нужно знать перед поездкой.",
+   "it": "Come raggiungere Hoarafushi e cosa sapere prima del soggiorno."
+  },
+  "getting-here.keep-noise-down-in-the-evening-take-litter-with": {
+   "dict": "t",
+   "en": "Keep noise down in the evening, take litter with you and greet people with a smile.",
+   "de": "Halten Sie abends die Lautstärke niedrig, nehmen Sie Müll mit und grüßen Sie freundlich.",
+   "zh": "晚间请保持安静，垃圾随身带走，微笑问候他人。",
+   "ru": "Вечером не шумите, уносите мусор с собой и приветствуйте людей с улыбкой.",
+   "it": "Fai poco rumore la sera, porta via i rifiuti e saluta con un sorriso."
+  },
+  "getting-here.land-in-male-international-flights-arrive-here": {
+   "dict": "t",
+   "en": "Land in Malé. International flights arrive here.",
+   "de": "Landung in Malé. Hier kommen die internationalen Flüge an.",
+   "zh": "在马累降落，国际航班均抵达此处。",
+   "ru": "Приземлитесь в Мале. Сюда прибывают международные рейсы.",
+   "it": "Atterra a Malé. Qui arrivano i voli internazionali."
+  },
+  "getting-here.leave-a-comfortable-gap-between-your-internation": {
+   "dict": "t",
+   "en": "Leave a comfortable gap between your international arrival and your domestic flight, and tell us your flight details so we can plan your pickup. Not sure which flight to take? Message us and we will help.",
+   "de": "Planen Sie genügend Zeit zwischen Ihrer internationalen Ankunft und Ihrem Inlandsflug ein und teilen Sie uns Ihre Flugdaten mit, damit wir die Abholung planen können. Unsicher, welchen Flug Sie nehmen sollen? Schreiben Sie uns, wir helfen gern.",
+   "zh": "请在国际航班抵达与国内航班之间预留充足时间，并告知我们航班信息以便安排接送。不确定选哪个航班？欢迎留言，我们乐意协助。",
+   "ru": "Оставьте достаточный запас времени между международным прилётом и внутренним рейсом и сообщите нам данные рейса, чтобы мы спланировали встречу. Не уверены, какой рейс выбрать? Напишите нам, мы поможем.",
+   "it": "Lascia un margine adeguato tra l'arrivo internazionale e il volo interno e comunicaci i dettagli del volo per organizzare il ritiro. Non sai quale volo scegliere? Scrivici, ti aiuteremo."
+  },
+  "getting-here.male": {
+   "dict": "t",
+   "en": "Malé",
+   "de": "Malé",
+   "zh": "马累",
+   "ru": "Мале",
+   "it": "Malé"
+  },
+  "getting-here.mosques-and-prayer-times": {
+   "dict": "t",
+   "en": "Mosques and prayer times",
+   "de": "Moscheen und Gebetszeiten",
+   "zh": "清真寺与祷告时间",
+   "ru": "Мечети и время молитвы",
+   "it": "Moschee e orari di preghiera"
+  },
+  "getting-here.most-international-flights-arrive-at-velana-inte": {
+   "dict": "t",
+   "en": "Most international flights arrive at Velana International Airport (MLE).",
+   "de": "Die meisten internationalen Flüge landen am Velana International Airport (MLE).",
+   "zh": "大多数国际航班抵达维拉纳国际机场（MLE）。",
+   "ru": "Большинство международных рейсов прибывают в международный аэропорт Велана (MLE).",
+   "it": "La maggior parte dei voli internazionali atterra all'aeroporto internazionale Velana (MLE)."
+  },
+  "getting-here.north": {
+   "dict": "t",
+   "en": "North",
+   "de": "Norden",
+   "zh": "北",
+   "ru": "Север",
+   "it": "Nord"
+  },
+  "getting-here.north-of-male": {
+   "dict": "t",
+   "en": "North of Malé",
+   "de": "Nördlich von Malé",
+   "zh": "马累以北",
+   "ru": "К северу от Мале",
+   "it": "A nord di Malé"
+  },
+  "getting-here.photography": {
+   "dict": "t",
+   "en": "Photography",
+   "de": "Fotografieren",
+   "zh": "摄影",
+   "ru": "Фотография",
+   "it": "Fotografia"
+  },
+  "getting-here.pickup-by-vehicle-about-10-minutes": {
+   "dict": "t",
+   "en": "Pickup by vehicle, about 10 minutes",
+   "de": "Abholung per Fahrzeug, ca. 10 Minuten",
+   "zh": "车辆接送，约 10 分钟",
+   "ru": "Встреча на автомобиле, около 10 минут",
+   "it": "Ritiro in auto, circa 10 minuti"
+  },
+  "getting-here.please-ask-before-photographing-people-especiall": {
+   "dict": "t",
+   "en": "Please ask before photographing people, especially women and children. Boats, reefs and sunsets are always fair game.",
+   "de": "Bitte fragen Sie, bevor Sie Menschen fotografieren, besonders Frauen und Kinder. Boote, Riffe und Sonnenuntergänge sind jederzeit erlaubt.",
+   "zh": "拍摄他人前请先征得同意，尤其是女性和儿童。船只、珊瑚礁和日落随时欢迎拍摄。",
+   "ru": "Спрашивайте разрешения, прежде чем фотографировать людей, особенно женщин и детей. Лодки, рифы и закаты снимать можно всегда.",
+   "it": "Chiedi sempre prima di fotografare le persone, soprattutto donne e bambini. Barche, barriere e tramonti vanno sempre bene."
+  },
+  "getting-here.respect-local-life": {
+   "dict": "t",
+   "en": "Respect local life",
+   "de": "Respekt vor dem Inselleben",
+   "zh": "尊重当地生活",
+   "ru": "Уважайте местную жизнь",
+   "it": "Rispetta la vita locale"
+  },
+  "getting-here.schematic-map-not-to-scale": {
+   "dict": "t",
+   "en": "Schematic map, not to scale.",
+   "de": "Schematische Karte, nicht maßstabsgetreu.",
+   "zh": "示意图，未按比例绘制。",
+   "ru": "Схематическая карта, не в масштабе.",
+   "it": "Mappa schematica, non in scala."
+  },
+  "getting-here.send-us-your-flight": {
+   "dict": "t",
+   "en": "Send us your flight",
+   "de": "Flugdaten senden",
+   "zh": "发送航班信息",
+   "ru": "Отправить данные рейса",
+   "it": "Invia il tuo volo"
+  },
+  "getting-here.swimming-and-weather": {
+   "dict": "t",
+   "en": "Swimming and weather",
+   "de": "Schwimmen und Wetter",
+   "zh": "游泳与天气",
+   "ru": "Купание и погода",
+   "it": "Nuoto e meteo"
+  },
+  "getting-here.swimming-spots-are-available-in-the-beach-area-a": {
+   "dict": "t",
+   "en": "Swimming spots are available in the beach area. Always watch out for bad weather, and follow the advice of our team.",
+   "de": "Badestellen gibt es im Strandbereich. Achten Sie stets auf schlechtes Wetter und folgen Sie den Hinweisen unseres Teams.",
+   "zh": "海滩区域设有游泳地点。请时刻留意恶劣天气，并听从我们团队的建议。",
+   "ru": "Места для купания есть в пляжной зоне. Всегда следите за плохой погодой и следуйте советам нашей команды.",
+   "it": "Le zone per nuotare si trovano nell'area della spiaggia. Fai sempre attenzione al maltempo e segui i consigli del nostro team."
+  },
+  "getting-here.swimwear": {
+   "dict": "t",
+   "en": "Swimwear",
+   "de": "Badebekleidung",
+   "zh": "泳装",
+   "ru": "Купальники",
+   "it": "Costumi da bagno"
+  },
+  "getting-here.swimwear-is-for-designated-beach-areas-and-for-b": {
+   "dict": "t",
+   "en": "Swimwear is for designated beach areas and for boat trips and excursions. Ask us where to swim, and cover up when you leave the beach.",
+   "de": "Badebekleidung ist für ausgewiesene Strandbereiche sowie Bootsfahrten und Ausflüge gedacht. Fragen Sie uns, wo Sie schwimmen können, und bedecken Sie sich, wenn Sie den Strand verlassen.",
+   "zh": "泳装仅限指定海滩区域以及乘船出海和各类行程时穿着。请向我们咨询可游泳的地点，离开海滩时请穿上外衣。",
+   "ru": "Купальники допустимы только на отведённых пляжах, во время морских прогулок и экскурсий. Спросите нас, где можно купаться, и прикрывайтесь, покидая пляж.",
+   "it": "I costumi da bagno sono per le spiagge designate, le gite in barca e le escursioni. Chiedici dove nuotare e copriti quando lasci la spiaggia."
+  },
+  "getting-here.the-island-follows-the-call-to-prayer-some-shops": {
+   "dict": "t",
+   "en": "The island follows the call to prayer. Some shops may close for short periods. Cover fully if you visit a mosque.",
+   "de": "Auf der Insel gilt der Gebetsruf. Einige Geschäfte schließen kurzzeitig. Bedecken Sie sich vollständig, wenn Sie eine Moschee besuchen.",
+   "zh": "岛上遵循祷告时间，部分商店可能短暂关门。参观清真寺时请着装完整遮盖。",
+   "ru": "На острове соблюдают время молитвы, некоторые магазины могут ненадолго закрываться. При посещении мечети оденьтесь закрыто.",
+   "it": "L'isola segue il richiamo alla preghiera. Alcuni negozi possono chiudere per brevi periodi. Copriti completamente se visiti una moschea."
+  },
+  "getting-here.velana-international-airport-mle": {
+   "dict": "t",
+   "en": "Velana International Airport (MLE)",
+   "de": "Velana International Airport (MLE)",
+   "zh": "维拉纳国际机场 (MLE)",
+   "ru": "Международный аэропорт Велана (MLE)",
+   "it": "Aeroporto Internazionale Velana (MLE)"
+  },
+  "getting-here.velana-intl-mle": {
+   "dict": "t",
+   "en": "Velana Intl. (MLE)",
+   "de": "Velana Intl. (MLE)",
+   "zh": "维拉纳国际机场 (MLE)",
+   "ru": "Велана (MLE)",
+   "it": "Velana Intl. (MLE)"
+  },
+  "getting-here.we-meet-you": {
+   "dict": "t",
+   "en": "We meet you",
+   "de": "Wir holen Sie ab",
+   "zh": "我们来接您",
+   "ru": "Мы вас встретим",
+   "it": "Veniamo a prenderti"
+  },
+  "getting-here.we-meet-you-at-hoarafushi-airport-and-drive-you": {
+   "dict": "t",
+   "en": "We meet you at Hoarafushi Airport and drive you to Avara Sands.",
+   "de": "Wir empfangen Sie am Flughafen Hoarafushi und fahren Sie zum Avara Sands.",
+   "zh": "我们在霍拉富希机场接您，并送您前往 Avara Sands。",
+   "ru": "Мы встретим вас в аэропорту Хоарафуши и отвезём в Avara Sands.",
+   "it": "Ti accogliamo all'aeroporto di Hoarafushi e ti accompagniamo ad Avara Sands."
+  },
+  "getting-here.your-journey-at-a-glance": {
+   "dict": "t",
+   "en": "Your journey at a glance",
+   "de": "Ihre Reise auf einen Blick",
+   "zh": "旅程一览",
+   "ru": "Ваш путь вкратце",
+   "it": "Il tuo viaggio in sintesi"
+  },
+  "getting-here.your-journey-north": {
+   "dict": "t",
+   "en": "Your journey north",
+   "de": "Ihre Reise in den Norden",
+   "zh": "您的北上之旅",
+   "ru": "Ваше путешествие на север",
+   "it": "Il tuo viaggio verso nord"
+  },
+  "home.dining": {
+   "dict": "t",
+   "en": "Dining",
+   "de": "Dinieren",
+   "zh": "餐饮",
+   "ru": "Рестораны",
+   "it": "Ristorante"
+  },
+  "home.discover-the-north": {
+   "dict": "t",
+   "en": "Discover the north",
+   "de": "Den Norden erleben",
+   "zh": "发现北部",
+   "ru": "Откройте Север",
+   "it": "Scopri il nord"
+  },
+  "home.explore": {
+   "dict": "t",
+   "en": "Explore",
+   "de": "Entdecken",
+   "zh": "探索",
+   "ru": "Исследовать",
+   "it": "Esplora"
+  },
+  "home.explore-the-north": {
+   "dict": "t",
+   "en": "Explore the north",
+   "de": "Den Norden erkunden",
+   "zh": "探索北部",
+   "ru": "Исследуйте Север",
+   "it": "Esplora il nord"
+  },
+  "home.maldives": {
+   "dict": "t",
+   "en": "Maldives",
+   "de": "Malediven",
+   "zh": "马尔代夫",
+   "ru": "Мальдивы",
+   "it": "Maldive"
+  },
+  "home.on-hoarafushi-in-haa-alif-at-the-top-of-the-mald": {
+   "dict": "t",
+   "en": "On Hoarafushi in Haa Alif, at the top of the Maldives, life runs on island time. Swim in the lagoon, spend the afternoon on a sandbank and end the day with fresh fish and the sound of the sea. Avara Sands is your easy, barefoot base in the north.",
+   "de": "Auf Hoarafushi in Haa Alif, ganz im Norden der Malediven, läuft das Leben im Inseltempo. Schwimmen Sie in der Lagune, verbringen Sie den Nachmittag auf einer Sandbank und lassen Sie den Tag mit frischem Fisch und dem Rauschen des Meeres ausklingen. Avara Sands ist Ihr entspannter, barfüßiger Stützpunkt im Norden.",
+   "zh": "在马尔代夫最北端的哈阿里夫环礁霍拉富希岛，生活遵循海岛的节奏。在泻湖里畅游，在沙洲上度过午后，以鲜鱼与海浪声结束一天。Avara Sands 是您在北部轻松惬意的赤足落脚点。",
+   "ru": "На Хоарафуши в атолле Ха-Алиф, на самом севере Мальдив, жизнь идёт в островном ритме. Плавайте в лагуне, проводите день на песчаной косе и завершайте его свежей рыбой под шум моря. Avara Sands — ваша спокойная база на севере, где можно ходить босиком.",
+   "it": "A Hoarafushi, nell'atollo di Haa Alif, all'estremo nord delle Maldive, la vita segue il ritmo dell'isola. Nuota nella laguna, trascorri il pomeriggio su un banco di sabbia e concludi la giornata con pesce fresco e il suono del mare. Avara Sands è la tua base semplice e a piedi nudi nel nord."
+  },
+  "home.see-sable": {
+   "dict": "t",
+   "en": "See SABLE",
+   "de": "SABLE ansehen",
+   "zh": "查看 SABLE",
+   "ru": "О SABLE",
+   "it": "Scopri SABLE"
+  },
+  "menu.book-now": {
+   "dict": "t",
+   "en": "Book now",
+   "de": "Jetzt buchen",
+   "zh": "立即预订",
+   "ru": "Забронировать",
+   "it": "Prenota ora"
+  },
+  "menu.book-your-stay": {
+   "dict": "t",
+   "en": "Book your stay",
+   "de": "Aufenthalt buchen",
+   "zh": "预订住宿",
+   "ru": "Забронировать проживание",
+   "it": "Prenota il soggiorno"
+  },
+  "menu.close": {
+   "dict": "t",
+   "en": "Close",
+   "de": "Schließen",
+   "zh": "关闭",
+   "ru": "Закрыть",
+   "it": "Chiudi"
+  },
+  "menu.close-menu": {
+   "dict": "t",
+   "en": "Close menu",
+   "de": "Menü schließen",
+   "zh": "关闭菜单",
+   "ru": "Закрыть меню",
+   "it": "Chiudi menu"
+  },
+  "menu.contact": {
+   "dict": "t",
+   "en": "Contact",
+   "de": "Kontakt",
+   "zh": "联系我们",
+   "ru": "Контакты",
+   "it": "Contatti"
+  },
+  "menu.dining-at-sable": {
+   "dict": "t",
+   "en": "Dining at SABLE",
+   "de": "Dinieren im SABLE",
+   "zh": "SABLE 餐厅",
+   "ru": "Ужин в SABLE",
+   "it": "Cenare al SABLE"
+  },
+  "menu.explore-the-north": {
+   "dict": "t",
+   "en": "Explore the North",
+   "de": "Den Norden entdecken",
+   "zh": "探索北部",
+   "ru": "Откройте Север",
+   "it": "Scopri il Nord"
+  },
+  "menu.getting-here": {
+   "dict": "t",
+   "en": "Getting here",
+   "de": "Anreise",
+   "zh": "如何到达",
+   "ru": "Как добраться",
+   "it": "Come arrivare"
+  },
+  "menu.holiday-offers": {
+   "dict": "t",
+   "en": "Holiday offers",
+   "de": "Urlaubsangebote",
+   "zh": "度假优惠",
+   "ru": "Предложения для отпуска",
+   "it": "Offerte vacanza"
+  },
+  "menu.menu": {
+   "dict": "t",
+   "en": "Menu",
+   "de": "Menü",
+   "zh": "菜单",
+   "ru": "Меню",
+   "it": "Menu"
+  },
+  "menu.republic-of-maldives": {
+   "dict": "t",
+   "en": "Republic of Maldives",
+   "de": "Republik Malediven",
+   "zh": "马尔代夫共和国",
+   "ru": "Республика Мальдивы",
+   "it": "Repubblica delle Maldive"
+  },
+  "menu.stay": {
+   "dict": "t",
+   "en": "Stay",
+   "de": "Aufenthalt",
+   "zh": "住宿",
+   "ru": "Проживание",
+   "it": "Soggiorno"
+  },
+  "north.a-day-on-an-island-of-your-own-with-lunch-in-the": {
+   "dict": "t",
+   "en": "A day on an island of your own, with lunch in the shade of the palms.",
+   "de": "Ein Tag auf Ihrer eigenen Insel, mit Mittagessen im Schatten der Palmen.",
+   "zh": "在属于您自己的小岛上度过一天，在棕榈树荫下享用午餐。",
+   "ru": "День на собственном острове с обедом в тени пальм.",
+   "it": "Una giornata su un'isola tutta per te, con pranzo all'ombra delle palme."
+  },
+  "north.a-ribbon-of-white-sand-with-nothing-around-but-s": {
+   "dict": "t",
+   "en": "A ribbon of white sand with nothing around but sea and sky.",
+   "de": "Ein Band aus weißem Sand, umgeben von nichts als Meer und Himmel.",
+   "zh": "一条白色沙带，四周唯有大海与天空。",
+   "ru": "Лента белого песка, вокруг — только море и небо.",
+   "it": "Un nastro di sabbia bianca, circondato solo da mare e cielo."
+  },
+  "north.all-inclusive-packages-from-usd-1-800-per-couple": {
+   "dict": "t",
+   "en": "All-inclusive packages from USD 1,800 per couple, with your stay, meals, domestic flights and transfers included.",
+   "de": "All-inclusive-Pakete ab 1.800 USD pro Paar, mit Unterkunft, Mahlzeiten, Inlandsflügen und Transfers.",
+   "zh": "全包套餐，每对 1,800 美元起，包含住宿、餐食、国内航班及接送。",
+   "ru": "Пакеты «всё включено» от 1 800 USD за пару: проживание, питание, внутренние перелёты и трансферы включены.",
+   "it": "Pacchetti all inclusive da 1.800 USD a coppia, con soggiorno, pasti, voli interni e transfer inclusi."
+  },
+  "north.beneath-the-surface": {
+   "dict": "t",
+   "en": "Beneath the surface",
+   "de": "Unter der Oberfläche",
+   "zh": "海面之下",
+   "ru": "Под поверхностью",
+   "it": "Sotto la superficie"
+  },
+  "north.discover": {
+   "dict": "t",
+   "en": "Discover",
+   "de": "Entdecken",
+   "zh": "了解",
+   "ru": "Узнать",
+   "it": "Scopri"
+  },
+  "north.dive-into-the-open-blue-and-explore-the-reefs-of": {
+   "dict": "t",
+   "en": "Dive into the open blue and explore the reefs of the north.",
+   "de": "Tauchen Sie ins offene Blau und erkunden Sie die Riffe des Nordens.",
+   "zh": "潜入蔚蓝大海，探索北部的珊瑚礁。",
+   "ru": "Погрузитесь в открытую синеву и исследуйте рифы Севера.",
+   "it": "Tuffati nel blu e esplora le barriere del nord."
+  },
+  "north.explore-northern-maldives": {
+   "dict": "t",
+   "en": "Explore Northern Maldives",
+   "de": "Die Nördlichen Malediven entdecken",
+   "zh": "探索马尔代夫北部",
+   "ru": "Откройте Северные Мальдивы",
+   "it": "Esplora le Maldive del Nord"
+  },
+  "north.explore-northern-maldives-2": {
+   "dict": "h",
+   "en": "Explore Northern <em>Maldives</em>",
+   "de": "Die Nördlichen Malediven <em>entdecken</em>",
+   "zh": "探索马尔代夫<em>北部</em>",
+   "ru": "Откройте Северные <em>Мальдивы</em>",
+   "it": "Esplora le Maldive <em>del Nord</em>"
+  },
+  "north.glide-alongside-manta-rays-in-the-open-ocean": {
+   "dict": "t",
+   "en": "Glide alongside manta rays in the open ocean.",
+   "de": "Gleiten Sie im offenen Ozean neben Mantarochen.",
+   "zh": "在广阔的海洋中与蝠鲼并肩滑行。",
+   "ru": "Скользите рядом с мантами в открытом океане.",
+   "it": "Scivola accanto alle mante nell'oceano aperto."
+  },
+  "north.lagoons-sandbanks-and-reefs-all-within-easy-reac": {
+   "dict": "t",
+   "en": "Lagoons, sandbanks and reefs, all within easy reach.",
+   "de": "Lagunen, Sandbänke und Riffe, alles leicht erreichbar.",
+   "zh": "泻湖、沙洲与珊瑚礁，触手可及。",
+   "ru": "Лагуны, песчаные косы и рифы — всё рядом.",
+   "it": "Lagune, banchi di sabbia e barriere, tutto a portata di mano."
+  },
+  "north.let-us-plan-your-island-days": {
+   "dict": "t",
+   "en": "Let us plan your island days",
+   "de": "Lassen Sie uns Ihre Inseltage planen",
+   "zh": "让我们为您规划海岛时光",
+   "ru": "Позвольте нам спланировать ваши островные дни",
+   "it": "Lascia che pianifichiamo le tue giornate sull'isola"
+  },
+  "north.meet-the-gentle-giant-of-the-indian-ocean": {
+   "dict": "t",
+   "en": "Meet the gentle giant of the Indian Ocean.",
+   "de": "Begegnen Sie dem sanften Riesen des Indischen Ozeans.",
+   "zh": "邂逅印度洋的温柔巨人。",
+   "ru": "Встретьте мягкого гиганта Индийского океана.",
+   "it": "Incontra il gentile gigante dell'Oceano Indiano."
+  },
+  "north.on-the-water": {
+   "dict": "t",
+   "en": "On the water",
+   "de": "Auf dem Wasser",
+   "zh": "海面之上",
+   "ru": "На воде",
+   "it": "Sull'acqua"
+  },
+  "north.private-island-picnic": {
+   "dict": "t",
+   "en": "Private island picnic",
+   "de": "Privates Insel-Picknick",
+   "zh": "私人岛屿野餐",
+   "ru": "Пикник на частном острове",
+   "it": "Picnic sull'isola privata"
+  },
+  "north.sandbank-escape": {
+   "dict": "t",
+   "en": "Sandbank escape",
+   "de": "Sandbank-Auszeit",
+   "zh": "沙洲之旅",
+   "ru": "Побег на песчаную косу",
+   "it": "Fuga sul banco di sabbia"
+  },
+  "north.scuba-diving": {
+   "dict": "t",
+   "en": "Scuba diving",
+   "de": "Gerätetauchen",
+   "zh": "水肺潜水",
+   "ru": "Дайвинг с аквалангом",
+   "it": "Immersioni con le bombole"
+  },
+  "north.set-out-on-a-traditional-dhoni-at-golden-hour-as": {
+   "dict": "t",
+   "en": "Set out on a traditional dhoni at golden hour as dolphins play in the bow wave.",
+   "de": "Fahren Sie zur goldenen Stunde auf einem traditionellen Dhoni hinaus, während Delfine in der Bugwelle spielen.",
+   "zh": "黄金时刻乘传统多尼船出海，海豚在船头浪花中嬉戏。",
+   "ru": "Выйдите в море на традиционной дхони в золотой час, пока дельфины играют в носовой волне.",
+   "it": "Salpa su un tradizionale dhoni all'ora d'oro mentre i delfini giocano nell'onda di prua."
+  },
+  "north.slip-into-warm-clear-water-above-coral-gardens-a": {
+   "dict": "t",
+   "en": "Slip into warm, clear water above coral gardens alive with reef fish.",
+   "de": "Gleiten Sie in warmes, klares Wasser über Korallengärten voller Riffische.",
+   "zh": "滑入温暖清澈的海水，探访珊瑚花园，与热带鱼相伴。",
+   "ru": "Погрузитесь в тёплую прозрачную воду над коралловыми садами, где кишат рифовые рыбы.",
+   "it": "Immergiti in acque calde e limpide sopra giardini di corallo pieni di pesci di barriera."
+  },
+  "north.snorkelling": {
+   "dict": "t",
+   "en": "Snorkelling",
+   "de": "Schnorcheln",
+   "zh": "浮潜",
+   "ru": "Сноркелинг",
+   "it": "Snorkeling"
+  },
+  "north.sunset-dolphin-cruise": {
+   "dict": "t",
+   "en": "Sunset dolphin cruise",
+   "de": "Delfinfahrt bei Sonnenuntergang",
+   "zh": "日落观豚巡游",
+   "ru": "Закатная прогулка к дельфинам",
+   "it": "Crociera al tramonto con i delfini"
+  },
+  "north.swim-with-manta": {
+   "dict": "t",
+   "en": "Swim with manta",
+   "de": "Schwimmen mit Mantas",
+   "zh": "与蝠鲼同游",
+   "ru": "Плавание с мантами",
+   "it": "Nuota con le mante"
+  },
+  "north.swim-with-manta-rays": {
+   "dict": "t",
+   "en": "Swim with manta rays",
+   "de": "Schwimmen mit Mantarochen",
+   "zh": "与蝠鲼同游",
+   "ru": "Плавание с манта-скатами",
+   "it": "Nuota con le mante"
+  },
+  "north.swim-with-whale-shark": {
+   "dict": "t",
+   "en": "Swim with whale shark",
+   "de": "Schwimmen mit Walhaien",
+   "zh": "与鲸鲨同游",
+   "ru": "Плавание с китовой акулой",
+   "it": "Nuota con lo squalo balena"
+  },
+  "north.swim-with-whale-sharks": {
+   "dict": "t",
+   "en": "Swim with whale sharks",
+   "de": "Schwimmen mit Walhaien",
+   "zh": "与鲸鲨同游",
+   "ru": "Плавание с китовыми акулами",
+   "it": "Nuota con gli squali balena"
+  },
+  "north.tell-us-what-interests-you-and-we-will-help-arra": {
+   "dict": "t",
+   "en": "Tell us what interests you and we will help arrange it.",
+   "de": "Sagen Sie uns, was Sie interessiert, und wir helfen bei der Organisation.",
+   "zh": "告诉我们您的兴趣，我们帮您安排。",
+   "ru": "Расскажите, что вас интересует, и мы поможем организовать.",
+   "it": "Dicci cosa ti interessa e ti aiuteremo a organizzarlo."
+  },
+  "packages.10-nights": {
+   "dict": "t",
+   "en": "10 Nights",
+   "de": "10 Nächte",
+   "zh": "10 晚",
+   "ru": "10 ночей",
+   "it": "10 notti"
+  },
+  "packages.10-nights-accommodation-at-avara-sands": {
+   "dict": "t",
+   "en": "10 nights accommodation at Avara Sands.",
+   "de": "10 Nächte Unterkunft im Avara Sands.",
+   "zh": "在 Avara Sands 住宿 10 晚。",
+   "ru": "10 ночей проживания в Avara Sands.",
+   "it": "10 notti di alloggio ad Avara Sands."
+  },
+  "packages.5-nights": {
+   "dict": "t",
+   "en": "5 Nights",
+   "de": "5 Nächte",
+   "zh": "5 晚",
+   "ru": "5 ночей",
+   "it": "5 notti"
+  },
+  "packages.5-nights-accommodation-at-avara-sands": {
+   "dict": "t",
+   "en": "5 nights accommodation at Avara Sands.",
+   "de": "5 Nächte Unterkunft im Avara Sands.",
+   "zh": "在 Avara Sands 住宿 5 晚。",
+   "ru": "5 ночей проживания в Avara Sands.",
+   "it": "5 notti di alloggio ad Avara Sands."
+  },
+  "packages.7-nights": {
+   "dict": "t",
+   "en": "7 Nights",
+   "de": "7 Nächte",
+   "zh": "7 晚",
+   "ru": "7 ночей",
+   "it": "7 notti"
+  },
+  "packages.7-nights-accommodation-at-avara-sands": {
+   "dict": "t",
+   "en": "7 nights accommodation at Avara Sands.",
+   "de": "7 Nächte Unterkunft im Avara Sands.",
+   "zh": "在 Avara Sands 住宿 7 晚。",
+   "ru": "7 ночей проживания в Avara Sands.",
+   "it": "7 notti di alloggio ad Avara Sands."
+  },
+  "packages.additional-guests-children-and-single-occupancy": {
+   "dict": "t",
+   "en": "Additional guests, children and single occupancy are subject to separate quotations.",
+   "de": "Für zusätzliche Gäste, Kinder und Einzelbelegung erstellen wir gesonderte Angebote.",
+   "zh": "额外客人、儿童及单人入住另行报价。",
+   "ru": "Дополнительные гости, дети и одноместное размещение рассчитываются отдельно.",
+   "it": "Ospiti aggiuntivi, bambini e occupazione singola sono soggetti a preventivo separato."
+  },
+  "packages.all-applicable-taxes-and-green-tax": {
+   "dict": "t",
+   "en": "All applicable taxes and Green Tax.",
+   "de": "Alle anfallenden Steuern und Green Tax.",
+   "zh": "所有适用税费及绿色税。",
+   "ru": "Все применимые налоги и Green Tax.",
+   "it": "Tutte le tasse applicabili e la Green Tax."
+  },
+  "packages.all-applicable-taxes-and-green-tax-are-included": {
+   "dict": "t",
+   "en": "All applicable taxes and Green Tax are included.",
+   "de": "Alle anfallenden Steuern und die Green Tax sind inbegriffen.",
+   "zh": "包含所有适用税费及绿色税。",
+   "ru": "Все применимые налоги и Green Tax включены.",
+   "it": "Tutte le tasse applicabili e la Green Tax sono incluse."
+  },
+  "packages.all-excursions-are-subject-to-weather-and-sea-co": {
+   "dict": "t",
+   "en": "All excursions are subject to weather and sea conditions.",
+   "de": "Alle Ausflüge hängen von Wetter und Seegang ab.",
+   "zh": "所有行程均视天气和海况而定。",
+   "ru": "Все экскурсии зависят от погоды и состояния моря.",
+   "it": "Tutte le escursioni dipendono dalle condizioni meteo e del mare."
+  },
+  "packages.all-packages-are-priced-per-couple-2-adults-shar": {
+   "dict": "t",
+   "en": "All packages are priced per couple (2 adults sharing one room) and include accommodation, meals, return domestic flights, return airport and boat transfers, and all applicable taxes, including Green Tax.",
+   "de": "Alle Pakete gelten pro Paar (2 Erwachsene in einem Zimmer) und beinhalten Unterkunft, Mahlzeiten, nationale Hin- und Rückflüge, Flughafen- und Bootstransfers (hin und zurück) sowie alle anfallenden Steuern einschließlich der Green Tax.",
+   "zh": "所有套餐均按每对情侣（2 位成人同住一间客房）计价，包含住宿、餐食、国内往返航班、机场及船只往返接送，以及所有适用税费（含绿色税）。",
+   "ru": "Цены всех пакетов указаны за пару (2 взрослых в одном номере) и включают проживание, питание, внутренние перелёты туда и обратно, трансферы из аэропорта и на лодке туда и обратно, а также все применимые налоги, включая Green Tax.",
+   "it": "Tutti i pacchetti sono per coppia (2 adulti in una camera) e includono alloggio, pasti, voli interni di andata e ritorno, trasferimenti in aeroporto e in barca di andata e ritorno e tutte le tasse applicabili, compresa la Green Tax."
+  },
+  "packages.all-prices-are-per-couple-based-on-two-adults-sh": {
+   "dict": "t",
+   "en": "All prices are per couple, based on two adults sharing one room.",
+   "de": "Alle Preise gelten pro Paar bei zwei Erwachsenen in einem Zimmer.",
+   "zh": "所有价格均按每对计算，基于两位成人同住一间客房。",
+   "ru": "Все цены указаны за пару при размещении двух взрослых в одном номере.",
+   "it": "Tutti i prezzi sono a coppia, per due adulti in una camera."
+  },
+  "packages.avara-escape": {
+   "dict": "t",
+   "en": "Avara Escape",
+   "de": "Avara Escape",
+   "zh": "Avara Escape",
+   "ru": "Avara Escape",
+   "it": "Avara Escape"
+  },
+  "packages.best-value": {
+   "dict": "t",
+   "en": "Best value",
+   "de": "Bestes Preis-Leistungs-Verhältnis",
+   "zh": "最超值",
+   "ru": "Самый выгодный",
+   "it": "Miglior valore"
+  },
+  "packages.book-this-package": {
+   "dict": "t",
+   "en": "Book this package",
+   "de": "Dieses Paket anfragen",
+   "zh": "预订此套餐",
+   "ru": "Забронировать пакет",
+   "it": "Prenota questo pacchetto"
+  },
+  "packages.complimentary-fruit-platter": {
+   "dict": "t",
+   "en": "Complimentary fruit platter.",
+   "de": "Obstteller als Aufmerksamkeit des Hauses.",
+   "zh": "赠送水果拼盘。",
+   "ru": "Комплиментарная фруктовая тарелка.",
+   "it": "Piatto di frutta in omaggio."
+  },
+  "packages.daily-breakfast-lunch-and-dinner": {
+   "dict": "t",
+   "en": "Daily breakfast, lunch and dinner.",
+   "de": "Täglich Frühstück, Mittag- und Abendessen.",
+   "zh": "每日早餐、午餐和晚餐。",
+   "ru": "Ежедневные завтрак, обед и ужин.",
+   "it": "Colazione, pranzo e cena ogni giorno."
+  },
+  "packages.dolphin-watching-cruise": {
+   "dict": "t",
+   "en": "Dolphin watching cruise.",
+   "de": "Delfinbeobachtungstour.",
+   "zh": "观豚巡游。",
+   "ru": "Прогулка к дельфинам.",
+   "it": "Crociera per osservare i delfini."
+  },
+  "packages.excursions-are-shared-group-experiences-unless-o": {
+   "dict": "t",
+   "en": "Excursions are shared group experiences unless otherwise specified.",
+   "de": "Ausflüge sind gemeinsame Gruppenerlebnisse, sofern nicht anders angegeben.",
+   "zh": "除非另有说明，各项行程均为团体共享体验。",
+   "ru": "Экскурсии проходят в группах, если не указано иное.",
+   "it": "Le escursioni sono esperienze di gruppo, salvo diversa indicazione."
+  },
+  "packages.flight-schedules-are-subject-to-airline-availabi": {
+   "dict": "t",
+   "en": "Flight schedules are subject to airline availability.",
+   "de": "Flugpläne unterliegen der Verfügbarkeit der Fluggesellschaft.",
+   "zh": "航班时刻视航空公司安排而定。",
+   "ru": "Расписание рейсов зависит от авиакомпании.",
+   "it": "Gli orari dei voli dipendono dalla disponibilità della compagnia aerea."
+  },
+  "packages.guided-house-reef-snorkelling-experience": {
+   "dict": "t",
+   "en": "Guided house reef snorkelling experience.",
+   "de": "Geführtes Schnorcheln am Hausriff.",
+   "zh": "house reef 浮潜向导体验。",
+   "ru": "Сноркелинг на домашнем рифе с гидом.",
+   "it": "Snorkeling guidato sulla barriera corallina della casa."
+  },
+  "packages.important-information": {
+   "dict": "t",
+   "en": "Important information",
+   "de": "Wichtige Informationen",
+   "zh": "重要信息",
+   "ru": "Важная информация",
+   "it": "Informazioni importanti"
+  },
+  "packages.island-hopping-experience": {
+   "dict": "t",
+   "en": "Island hopping experience.",
+   "de": "Inselhopping.",
+   "zh": "跳岛体验。",
+   "ru": "Путешествие по островам.",
+   "it": "Esperienza di island hopping."
+  },
+  "packages.local-island-exploration": {
+   "dict": "t",
+   "en": "Local island exploration.",
+   "de": "Erkundung der lokalen Insel.",
+   "zh": "探索当地岛屿。",
+   "ru": "Знакомство с местным островом.",
+   "it": "Esplorazione dell'isola locale."
+  },
+  "packages.one-romantic-beachfront-dining-experience": {
+   "dict": "t",
+   "en": "One romantic beachfront dining experience.",
+   "de": "Ein romantisches Dinner direkt am Strand.",
+   "zh": "一次浪漫的海滨晚餐体验。",
+   "ru": "Один романтический ужин на берегу.",
+   "it": "Una romantica cena fronte spiaggia."
+  },
+  "packages.one-special-beach-bbq-dinner": {
+   "dict": "t",
+   "en": "One special beach BBQ dinner.",
+   "de": "Ein besonderes BBQ-Abendessen am Strand.",
+   "zh": "一次特别的海滩烧烤晚餐。",
+   "ru": "Один особенный ужин-барбекю на пляже.",
+   "it": "Una speciale cena barbecue sulla spiaggia."
+  },
+  "packages.one-special-beach-dinner": {
+   "dict": "t",
+   "en": "One special beach dinner.",
+   "de": "Ein besonderes Abendessen am Strand.",
+   "zh": "一次特别的海滩晚餐。",
+   "ru": "Один особенный ужин на пляже.",
+   "it": "Una cena speciale sulla spiaggia."
+  },
+  "packages.package-includes": {
+   "dict": "t",
+   "en": "Package includes",
+   "de": "Das Paket beinhaltet",
+   "zh": "套餐包含",
+   "ru": "Пакет включает",
+   "it": "Il pacchetto include"
+  },
+  "packages.per-couple": {
+   "dict": "t",
+   "en": "per couple",
+   "de": "pro Paar",
+   "zh": "每对",
+   "ru": "за пару",
+   "it": "a coppia"
+  },
+  "packages.return-airport-and-boat-transfers-to-hoarafushi": {
+   "dict": "t",
+   "en": "Return airport and boat transfers to Hoarafushi.",
+   "de": "Flughafen- und Bootstransfers nach Hoarafushi und zurück.",
+   "zh": "往返霍拉富希的机场及船只接送。",
+   "ru": "Трансферы из аэропорта и на лодке до Хоарафуши и обратно.",
+   "it": "Transfer in aeroporto e in barca per Hoarafushi, andata e ritorno."
+  },
+  "packages.return-domestic-flights-and-transfers-are-includ": {
+   "dict": "t",
+   "en": "Return domestic flights and transfers are included.",
+   "de": "Nationale Hin- und Rückflüge und Transfers sind inbegriffen.",
+   "zh": "包含国内往返航班和接送。",
+   "ru": "Внутренние перелёты туда и обратно и трансферы включены.",
+   "it": "I voli interni di andata e ritorno e i transfer sono inclusi."
+  },
+  "packages.return-domestic-flights-for-two-adults": {
+   "dict": "t",
+   "en": "Return domestic flights for two adults.",
+   "de": "Nationale Hin- und Rückflüge für zwei Erwachsene.",
+   "zh": "两位成人的国内往返航班。",
+   "ru": "Внутренние перелёты туда и обратно для двух взрослых.",
+   "it": "Voli interni di andata e ritorno per due adulti."
+  },
+  "packages.sandbank-picnic-and-snorkelling-excursion": {
+   "dict": "t",
+   "en": "Sandbank picnic and snorkelling excursion.",
+   "de": "Sandbank-Picknick und Schnorchelausflug.",
+   "zh": "沙洲野餐与浮潜行程。",
+   "ru": "Пикник на песчаной косе и экскурсия со сноркелингом.",
+   "it": "Picnic sul banco di sabbia ed escursione di snorkeling."
+  },
+  "packages.sandbank-picnic-experience": {
+   "dict": "t",
+   "en": "Sandbank picnic experience.",
+   "de": "Picknick auf der Sandbank.",
+   "zh": "沙洲野餐体验。",
+   "ru": "Пикник на песчаной косе.",
+   "it": "Picnic sul banco di sabbia."
+  },
+  "packages.scuba-diving-motorised-watersports-and-optional": {
+   "dict": "t",
+   "en": "Scuba diving, motorised watersports and optional activities are not included.",
+   "de": "Gerätetauchen, motorisierte Wassersportarten und optionale Aktivitäten sind nicht inbegriffen.",
+   "zh": "不包含水肺潜水、机动水上运动及自选活动。",
+   "ru": "Дайвинг с аквалангом, моторизованные водные виды спорта и дополнительные занятия не включены.",
+   "it": "Immersioni con le bombole, sport acquatici a motore e attività opzionali non sono inclusi."
+  },
+  "packages.snorkelling-equipment-provided-during-included-e": {
+   "dict": "t",
+   "en": "Snorkelling equipment provided during included excursions.",
+   "de": "Schnorchelausrüstung wird bei den enthaltenen Ausflügen gestellt.",
+   "zh": "包含的行程中提供浮潜装备。",
+   "ru": "Снаряжение для сноркелинга предоставляется во время включённых экскурсий.",
+   "it": "Attrezzatura da snorkeling fornita durante le escursioni incluse."
+  },
+  "packages.stay-3-extra-nights-for-usd-400-more": {
+   "dict": "t",
+   "en": "Stay 3 extra nights for USD 400 more",
+   "de": "3 zusätzliche Nächte für 400 USD mehr",
+   "zh": "多住 3 晚，加 400 美元",
+   "ru": "Ещё 3 ночи за 400 USD дополнительно",
+   "it": "3 notti in più per 400 USD in più"
+  },
+  "packages.sunset-dolphin-watching-cruise": {
+   "dict": "t",
+   "en": "Sunset dolphin watching cruise.",
+   "de": "Delfinbeobachtung bei Sonnenuntergang.",
+   "zh": "日落观豚巡游。",
+   "ru": "Закатная прогулка к дельфинам.",
+   "it": "Crociera al tramonto per osservare i delfini."
+  },
+  "packages.sunset-fishing-experience": {
+   "dict": "t",
+   "en": "Sunset fishing experience.",
+   "de": "Angeln bei Sonnenuntergang.",
+   "zh": "日落垂钓体验。",
+   "ru": "Рыбалка на закате.",
+   "it": "Esperienza di pesca al tramonto."
+  },
+  "packages.two-guided-snorkelling-excursions": {
+   "dict": "t",
+   "en": "Two guided snorkelling excursions.",
+   "de": "Zwei geführte Schnorchelausflüge.",
+   "zh": "两次带向导的浮潜行程。",
+   "ru": "Две экскурсии со сноркелингом с гидом.",
+   "it": "Due escursioni guidate di snorkeling."
+  },
+  "reserve.adults": {
+   "dict": "t",
+   "en": "Adults",
+   "de": "Erwachsene",
+   "zh": "成人",
+   "ru": "Взрослые",
+   "it": "Adulti"
+  },
+  "reserve.age-12-and-under": {
+   "dict": "t",
+   "en": "Age 12 and under",
+   "de": "Bis 12 Jahre",
+   "zh": "12 岁及以下",
+   "ru": "До 12 лет",
+   "it": "Fino a 12 anni"
+  },
+  "reserve.age-13-and-over": {
+   "dict": "t",
+   "en": "Age 13 and over",
+   "de": "Ab 13 Jahren",
+   "zh": "13 岁及以上",
+   "ru": "От 13 лет",
+   "it": "Dai 13 anni"
+  },
+  "reserve.approximate-only-including-10-service-charge-18": {
+   "dict": "t",
+   "en": "Approximate only, including 10% service charge, 18% TGST and Green Tax. Final quote confirmed by our team. Children's room rates and extra beds are quoted separately.",
+   "de": "Nur eine Schätzung, inklusive 10 % Servicegebühr, 18 % TGST und Green Tax. Das endgültige Angebot bestätigt unser Team. Zimmerpreise für Kinder und Zustellbetten werden separat angeboten.",
+   "zh": "仅为估算，已含 10% 服务费、18% TGST 及绿色税。最终报价由我们的团队确认。儿童房价及加床另行报价。",
+   "ru": "Только ориентировочно, включая 10% сервисный сбор, 18% TGST и Green Tax. Окончательный расчёт подтвердит наша команда. Стоимость для детей и дополнительные кровати рассчитываются отдельно.",
+   "it": "Solo indicativo, include 10% di servizio, TGST al 18% e Green Tax. Il preventivo finale è confermato dal nostro team. Tariffe per bambini e letti aggiuntivi sono quotati separatamente."
+  },
+  "reserve.arrival-flight-details-optional": {
+   "dict": "t",
+   "en": "Arrival flight details (optional)",
+   "de": "Angaben zum Ankunftsflug (optional)",
+   "zh": "抵达航班信息（选填）",
+   "ru": "Данные рейса прибытия (необязательно)",
+   "it": "Dettagli del volo di arrivo (facoltativo)"
+  },
+  "reserve.arrival-flight-number-date-and-time-optional": {
+   "dict": "t",
+   "en": "Arrival flight: number, date and time (optional)",
+   "de": "Ankunftsflug: Nummer, Datum und Uhrzeit (optional)",
+   "zh": "抵达航班：航班号、日期和时间（选填）",
+   "ru": "Рейс прибытия: номер, дата и время (необязательно)",
+   "it": "Volo di arrivo: numero, data e ora (facoltativo)"
+  },
+  "reserve.assist-with-domestic-flights-mle-hrf-and-transfe": {
+   "dict": "t",
+   "en": "Assist with domestic flights (MLE – HRF) and transfers",
+   "de": "Unterstützung bei Inlandsflügen (MLE – HRF) und Transfers",
+   "zh": "协助安排国内航班（MLE – HRF）及接送",
+   "ru": "Помощь с внутренними рейсами (MLE – HRF) и трансферами",
+   "it": "Assistenza con i voli interni (MLE – HRF) e i transfer"
+  },
+  "reserve.children": {
+   "dict": "t",
+   "en": "Children",
+   "de": "Kinder",
+   "zh": "儿童",
+   "ru": "Дети",
+   "it": "Bambini"
+  },
+  "reserve.choose-your-dates-and-guests-this-is-a-request-o": {
+   "dict": "t",
+   "en": "Choose your dates and guests. This is a request only, so no payment is taken now. We reply on WhatsApp with availability and your quote.",
+   "de": "Wählen Sie Ihre Daten und Gäste. Dies ist nur eine Anfrage, es wird jetzt keine Zahlung verlangt. Wir antworten per WhatsApp mit Verfügbarkeit und Angebot.",
+   "zh": "选择您的日期和人数。此为预订请求，现在无需付款。我们将通过 WhatsApp 回复房态和报价。",
+   "ru": "Выберите даты и количество гостей. Это только запрос, оплата сейчас не взимается. Мы ответим в WhatsApp с наличием мест и расчётом.",
+   "it": "Scegli le date e gli ospiti. È solo una richiesta, nessun pagamento ora. Rispondiamo su WhatsApp con disponibilità e preventivo."
+  },
+  "reserve.estimated-total": {
+   "dict": "t",
+   "en": "Estimated total",
+   "de": "Geschätzte Gesamtsumme",
+   "zh": "预估总价",
+   "ru": "Ориентировочная сумма",
+   "it": "Totale stimato"
+  },
+  "reserve.fri": {
+   "dict": "t",
+   "en": "Fri",
+   "de": "Fr",
+   "zh": "周五",
+   "ru": "Пт",
+   "it": "Ven"
+  },
+  "reserve.guests": {
+   "dict": "t",
+   "en": "Guests",
+   "de": "Gäste",
+   "zh": "人数",
+   "ru": "Гости",
+   "it": "Ospiti"
+  },
+  "reserve.mon": {
+   "dict": "t",
+   "en": "Mon",
+   "de": "Mo",
+   "zh": "周一",
+   "ru": "Пн",
+   "it": "Lun"
+  },
+  "reserve.next-month": {
+   "dict": "t",
+   "en": "Next month",
+   "de": "Nächster Monat",
+   "zh": "下个月",
+   "ru": "Следующий месяц",
+   "it": "Mese successivo"
+  },
+  "reserve.no-preference": {
+   "dict": "t",
+   "en": "No preference",
+   "de": "Keine Präferenz",
+   "zh": "无偏好",
+   "ru": "Без предпочтений",
+   "it": "Nessuna preferenza"
+  },
+  "reserve.prefer-email": {
+   "dict": "t",
+   "en": "Prefer email?",
+   "de": "Lieber per E-Mail?",
+   "zh": "更喜欢邮件？",
+   "ru": "Предпочитаете почту?",
+   "it": "Preferisci l'email?"
+  },
+  "reserve.previous-month": {
+   "dict": "t",
+   "en": "Previous month",
+   "de": "Vorheriger Monat",
+   "zh": "上个月",
+   "ru": "Предыдущий месяц",
+   "it": "Mese precedente"
+  },
+  "reserve.request-availability": {
+   "dict": "t",
+   "en": "Request availability",
+   "de": "Verfügbarkeit anfragen",
+   "zh": "查询房态",
+   "ru": "Запросить наличие мест",
+   "it": "Richiedi disponibilità"
+  },
+  "reserve.return-domestic-flight-mle-hrf-usd-250-per-perso": {
+   "dict": "t",
+   "en": "Return domestic flight (MLE – HRF): USD 250 per person, the same rate for children.",
+   "de": "Inlandsflug hin und zurück (MLE – HRF): 250 USD pro Person, derselbe Preis für Kinder.",
+   "zh": "国内往返机票（MLE – HRF）：每人 250 美元，儿童同价。",
+   "ru": "Внутренний перелёт туда и обратно (MLE – HRF): 250 USD с человека, для детей та же цена.",
+   "it": "Volo interno di andata e ritorno (MLE – HRF): 250 USD a persona, stessa tariffa per i bambini."
+  },
+  "reserve.room": {
+   "dict": "t",
+   "en": "Room",
+   "de": "Zimmer",
+   "zh": "客房",
+   "ru": "Номер",
+   "it": "Camera"
+  },
+  "reserve.sat": {
+   "dict": "t",
+   "en": "Sat",
+   "de": "Sa",
+   "zh": "周六",
+   "ru": "Сб",
+   "it": "Sab"
+  },
+  "reserve.select-dates": {
+   "dict": "t",
+   "en": "Select dates",
+   "de": "Daten wählen",
+   "zh": "选择日期",
+   "ru": "Выберите даты",
+   "it": "Seleziona le date"
+  },
+  "reserve.select-your-check-in-date": {
+   "dict": "t",
+   "en": "Select your check-in date",
+   "de": "Wählen Sie das Anreisedatum",
+   "zh": "请选择入住日期",
+   "ru": "Выберите дату заезда",
+   "it": "Seleziona la data di check-in"
+  },
+  "reserve.select-your-dates-to-see-an-estimate": {
+   "dict": "t",
+   "en": "Select your dates to see an estimate",
+   "de": "Wählen Sie Ihre Daten, um eine Schätzung zu sehen",
+   "zh": "选择日期即可查看预估价格",
+   "ru": "Выберите даты, чтобы увидеть расчёт",
+   "it": "Seleziona le date per vedere una stima"
+  },
+  "reserve.standard": {
+   "dict": "t",
+   "en": "Standard",
+   "de": "Standard",
+   "zh": "标准",
+   "ru": "Стандарт",
+   "it": "Standard"
+  },
+  "reserve.sun": {
+   "dict": "t",
+   "en": "Sun",
+   "de": "So",
+   "zh": "周日",
+   "ru": "Вс",
+   "it": "Dom"
+  },
+  "reserve.thu": {
+   "dict": "t",
+   "en": "Thu",
+   "de": "Do",
+   "zh": "周四",
+   "ru": "Чт",
+   "it": "Gio"
+  },
+  "reserve.transfer": {
+   "dict": "t",
+   "en": "Transfer",
+   "de": "Transfer",
+   "zh": "接送",
+   "ru": "Трансфер",
+   "it": "Transfer"
+  },
+  "reserve.tue": {
+   "dict": "t",
+   "en": "Tue",
+   "de": "Di",
+   "zh": "周二",
+   "ru": "Вт",
+   "it": "Mar"
+  },
+  "reserve.wed": {
+   "dict": "t",
+   "en": "Wed",
+   "de": "Mi",
+   "zh": "周三",
+   "ru": "Ср",
+   "it": "Mer"
+  },
+  "reviews.country-month-year-source": {
+   "dict": "t",
+   "en": "Country · Month Year · Source",
+   "de": "Land · Monat Jahr · Quelle",
+   "zh": "国家 · 月份 年份 · 来源",
+   "ru": "Страна · Месяц Год · Источник",
+   "it": "Paese · Mese Anno · Fonte"
+  },
+  "reviews.guest-name": {
+   "dict": "t",
+   "en": "Guest name",
+   "de": "Name des Gastes",
+   "zh": "住客姓名",
+   "ru": "Имя гостя",
+   "it": "Nome dell'ospite"
+  },
+  "reviews.guest-reviews": {
+   "dict": "t",
+   "en": "Guest reviews",
+   "de": "Gästebewertungen",
+   "zh": "住客评价",
+   "ru": "Отзывы гостей",
+   "it": "Recensioni degli ospiti"
+  },
+  "reviews.next-reviews": {
+   "dict": "t",
+   "en": "Next reviews",
+   "de": "Weitere Bewertungen",
+   "zh": "下一组评价",
+   "ru": "Следующие отзывы",
+   "it": "Recensioni successive"
+  },
+  "reviews.previous-reviews": {
+   "dict": "t",
+   "en": "Previous reviews",
+   "de": "Vorherige Bewertungen",
+   "zh": "上一组评价",
+   "ru": "Предыдущие отзывы",
+   "it": "Recensioni precedenti"
+  },
+  "reviews.replace-this-with-a-real-guest-review-keep-it-sh": {
+   "dict": "t",
+   "en": "Replace this with a real guest review. Keep it short: a sentence or two about the stay, the rooms or the food at SABLE.",
+   "de": "Ersetzen Sie dies durch eine echte Gästebewertung. Kurz halten: ein bis zwei Sätze zum Aufenthalt, zu den Zimmern oder zum Essen im SABLE.",
+   "zh": "请替换为真实的住客评价。简短即可：一两句话，说说住宿、客房或 SABLE 的美食。",
+   "ru": "Замените это настоящим отзывом гостя. Коротко: одно-два предложения о проживании, номерах или кухне SABLE.",
+   "it": "Sostituisci con una vera recensione. Breve: una o due frasi sul soggiorno, le camere o il cibo del SABLE."
+  },
+  "reviews.what-our-guests-say-about-their-stay-in-the-nort": {
+   "dict": "t",
+   "en": "What our guests say about their stay in the north.",
+   "de": "Was unsere Gäste über ihren Aufenthalt im Norden sagen.",
+   "zh": "听听住客如何评价他们在北部的住宿体验。",
+   "ru": "Что гости говорят о своём отдыхе на Севере.",
+   "it": "Cosa dicono i nostri ospiti del loro soggiorno al nord."
+  },
+  "rooms.5-rooms": {
+   "dict": "t",
+   "en": "5 rooms",
+   "de": "5 Zimmer",
+   "zh": "5 间客房",
+   "ru": "5 номеров",
+   "it": "5 camere"
+  },
+  "rooms.a-first-floor-room-with-a-private-balcony-made-f": {
+   "dict": "t",
+   "en": "A first-floor room with a private balcony made for ocean views and sunset hours.",
+   "de": "Ein Zimmer im ersten Stock mit privatem Balkon für Meerblick und Sonnenuntergangsstunden.",
+   "zh": "二楼客房，配私人阳台，专为欣赏海景与日落时光而设。",
+   "ru": "Номер на втором этаже с собственным балконом — для видов на океан и закатных часов.",
+   "it": "Una camera al primo piano con balcone privato, pensata per la vista sull'oceano e le ore del tramonto."
+  },
+  "rooms.air-conditioning": {
+   "dict": "t",
+   "en": "Air conditioning",
+   "de": "Klimaanlage",
+   "zh": "空调",
+   "ru": "Кондиционер",
+   "it": "Aria condizionata"
+  },
+  "rooms.all-inclusive-packages-from-usd-1-800-per-couple": {
+   "dict": "t",
+   "en": "All-inclusive packages from USD 1,800 per couple",
+   "de": "All-inclusive-Pakete ab 1.800 USD pro Paar",
+   "zh": "全包套餐，每对 1,800 美元起",
+   "ru": "Пакеты «всё включено» от 1 800 USD за пару",
+   "it": "Pacchetti all inclusive da 1.800 USD a coppia"
+  },
+  "rooms.balcony": {
+   "dict": "t",
+   "en": "Balcony",
+   "de": "Balkon",
+   "zh": "阳台",
+   "ru": "Балкон",
+   "it": "Balcone"
+  },
+  "rooms.bath-amenities": {
+   "dict": "t",
+   "en": "Bath amenities",
+   "de": "Badezimmerausstattung",
+   "zh": "洗浴用品",
+   "ru": "Банные принадлежности",
+   "it": "Set da bagno"
+  },
+  "rooms.cool-bright-and-comfortable-on-the-ground-floor": {
+   "dict": "t",
+   "en": "Cool, bright and comfortable, on the ground floor.",
+   "de": "Kühl, hell und gemütlich, im Erdgeschoss.",
+   "zh": "清凉、明亮、舒适，位于一楼。",
+   "ru": "Прохладный, светлый и уютный номер на первом этаже.",
+   "it": "Fresca, luminosa e confortevole, al piano terra."
+  },
+  "rooms.daily-housekeeping": {
+   "dict": "t",
+   "en": "Daily housekeeping",
+   "de": "Tägliche Zimmerreinigung",
+   "zh": "每日客房清洁",
+   "ru": "Ежедневная уборка",
+   "it": "Pulizia giornaliera"
+  },
+  "rooms.deluxe-ocean-view": {
+   "dict": "t",
+   "en": "Deluxe Ocean View",
+   "de": "Deluxe mit Meerblick",
+   "zh": "豪华海景房",
+   "ru": "Делюкс с видом на океан",
+   "it": "Deluxe vista oceano"
+  },
+  "rooms.deluxe-ocean-view-room": {
+   "dict": "t",
+   "en": "Deluxe Ocean View Room",
+   "de": "Deluxe-Zimmer mit Meerblick",
+   "zh": "豪华海景客房",
+   "ru": "Номер Делюкс с видом на океан",
+   "it": "Camera Deluxe vista oceano"
+  },
+  "rooms.excursion-desk": {
+   "dict": "t",
+   "en": "Excursion desk",
+   "de": "Ausflugsberatung",
+   "zh": "行程咨询台",
+   "ru": "Стойка экскурсий",
+   "it": "Banco escursioni"
+  },
+  "rooms.first-floor": {
+   "dict": "t",
+   "en": "First floor",
+   "de": "Erster Stock",
+   "zh": "二层",
+   "ru": "Второй этаж",
+   "it": "Primo piano"
+  },
+  "rooms.fresh-towels": {
+   "dict": "t",
+   "en": "Fresh towels",
+   "de": "Frische Handtücher",
+   "zh": "干净毛巾",
+   "ru": "Свежие полотенца",
+   "it": "Asciugamani freschi"
+  },
+  "rooms.from": {
+   "dict": "t",
+   "en": "From",
+   "de": "Ab",
+   "zh": "起",
+   "ru": "От",
+   "it": "Da"
+  },
+  "rooms.ground-floor": {
+   "dict": "t",
+   "en": "Ground floor",
+   "de": "Erdgeschoss",
+   "zh": "一层",
+   "ru": "Первый этаж",
+   "it": "Piano terra"
+  },
+  "rooms.included-in-the-deluxe-ocean-view-room": {
+   "dict": "t",
+   "en": "Included in the Deluxe Ocean View Room",
+   "de": "Im Deluxe-Zimmer mit Meerblick inbegriffen",
+   "zh": "豪华海景客房包含",
+   "ru": "Включено в номер Делюкс с видом на океан",
+   "it": "Incluso nella Camera Deluxe vista oceano"
+  },
+  "rooms.included-in-the-standard-room": {
+   "dict": "t",
+   "en": "Included in the Standard Room",
+   "de": "Im Standardzimmer inbegriffen",
+   "zh": "标准房包含",
+   "ru": "Включено в стандартный номер",
+   "it": "Incluso nella Camera Standard"
+  },
+  "rooms.ocean-view": {
+   "dict": "t",
+   "en": "Ocean view",
+   "de": "Meerblick",
+   "zh": "海景",
+   "ru": "Вид на океан",
+   "it": "Vista sull'oceano"
+  },
+  "rooms.per-night-bed-and-breakfast": {
+   "dict": "t",
+   "en": "per night · bed and breakfast",
+   "de": "pro Nacht · Übernachtung mit Frühstück",
+   "zh": "每晚 · 含早餐",
+   "ru": "за ночь · с завтраком",
+   "it": "a notte · pernottamento e colazione"
+  },
+  "rooms.plus-taxes-and-charges-you-will-see-an-estimated": {
+   "dict": "t",
+   "en": "Plus taxes and charges. You will see an estimated total when you book.",
+   "de": "Zuzüglich Steuern und Gebühren. Beim Buchen sehen Sie eine geschätzte Gesamtsumme.",
+   "zh": "另加税费。预订时可查看预估总价。",
+   "ru": "Плюс налоги и сборы. Ориентировочную сумму вы увидите при бронировании.",
+   "it": "Più tasse e oneri. Vedrai un totale stimato al momento della prenotazione."
+  },
+  "rooms.private-balcony": {
+   "dict": "t",
+   "en": "Private balcony",
+   "de": "Privater Balkon",
+   "zh": "私人阳台",
+   "ru": "Собственный балкон",
+   "it": "Balcone privato"
+  },
+  "rooms.return-domestic-flight-mle-hrf-usd-250-per-perso": {
+   "dict": "t",
+   "en": "Return domestic flight (MLE – HRF): USD 250 per person, the same rate for children. Final quote confirmed by our team.",
+   "de": "Inlandsflug hin und zurück (MLE – HRF): 250 USD pro Person, derselbe Preis für Kinder. Das endgültige Angebot bestätigt unser Team.",
+   "zh": "国内往返机票（MLE – HRF）：每人 250 美元，儿童同价。最终报价由我们的团队确认。",
+   "ru": "Внутренний перелёт туда и обратно (MLE – HRF): 250 USD с человека, для детей та же цена. Окончательный расчёт подтвердит наша команда.",
+   "it": "Volo interno di andata e ritorno (MLE – HRF): 250 USD a persona, stessa tariffa per i bambini. Il preventivo finale è confermato dal nostro team."
+  },
+  "rooms.room-amenities": {
+   "dict": "t",
+   "en": "Room amenities",
+   "de": "Zimmerausstattung",
+   "zh": "客房设施",
+   "ru": "Удобства в номере",
+   "it": "Servizi della camera"
+  },
+  "rooms.room-type": {
+   "dict": "t",
+   "en": "Room type",
+   "de": "Zimmertyp",
+   "zh": "房型",
+   "ru": "Тип номера",
+   "it": "Tipo di camera"
+  },
+  "rooms.sleeps-2-guests": {
+   "dict": "t",
+   "en": "Sleeps 2 guests",
+   "de": "Für 2 Gäste",
+   "zh": "可住 2 位客人",
+   "ru": "На 2 гостей",
+   "it": "Per 2 ospiti"
+  },
+  "rooms.standard-room": {
+   "dict": "t",
+   "en": "Standard Room",
+   "de": "Standardzimmer",
+   "zh": "标准房",
+   "ru": "Стандартный номер",
+   "it": "Camera Standard"
+  },
+  "rooms.stay-with-us": {
+   "dict": "t",
+   "en": "Stay with us",
+   "de": "Bleiben Sie bei uns",
+   "zh": "入住我们",
+   "ru": "Остановитесь у нас",
+   "it": "Soggiorna da noi"
+  },
+  "rooms.tea-and-coffee": {
+   "dict": "t",
+   "en": "Tea and coffee",
+   "de": "Tee und Kaffee",
+   "zh": "茶和咖啡",
+   "ru": "Чай и кофе",
+   "it": "Tè e caffè"
+  },
+  "rooms.ten-rooms-in-a-quiet-corner-of-hoarafushi": {
+   "dict": "t",
+   "en": "Ten rooms in a quiet corner of Hoarafushi.",
+   "de": "Zehn Zimmer in einer ruhigen Ecke von Hoarafushi.",
+   "zh": "十间客房，坐落于霍拉富希一处宁静的角落。",
+   "ru": "Десять номеров в тихом уголке Хоарафуши.",
+   "it": "Dieci camere in un angolo tranquillo di Hoarafushi."
+  },
+  "rooms.twin-beds-available": {
+   "dict": "t",
+   "en": "Twin beds available",
+   "de": "Zwei Einzelbetten möglich",
+   "zh": "可提供双床",
+   "ru": "Возможны две кровати",
+   "it": "Letti singoli disponibili"
+  },
+  "rooms.view-offers": {
+   "dict": "t",
+   "en": "View offers",
+   "de": "Angebote ansehen",
+   "zh": "查看优惠",
+   "ru": "Смотреть предложения",
+   "it": "Vedi le offerte"
+  },
+  "sables.all-day-by-the-sea": {
+   "dict": "t",
+   "en": "All day, by the sea",
+   "de": "Den ganzen Tag am Meer",
+   "zh": "全天候，临海而食",
+   "ru": "Весь день у моря",
+   "it": "Tutto il giorno, in riva al mare"
+  },
+  "sables.all-day-island-dining-and-beach-club": {
+   "dict": "t",
+   "en": "All-day island dining and beach club.",
+   "de": "Ganztägige Inselküche und Beach Club.",
+   "zh": "全天候海岛餐饮与海滩俱乐部。",
+   "ru": "Островная кухня и пляжный клуб весь день.",
+   "it": "Cucina dell'isola e beach club tutto il giorno."
+  },
+  "sables.as-the-light-fades-the-beach-club-turns-warm-qui": {
+   "dict": "t",
+   "en": "As the light fades, the beach club turns warm, quiet and candlelit.",
+   "de": "Wenn das Licht schwindet, wird der Beach Club warm, ruhig und von Kerzenlicht erhellt.",
+   "zh": "夕光渐隐，海滩俱乐部变得温暖、宁静，烛光摇曳。",
+   "ru": "Когда меркнет свет, пляжный клуб становится тёплым, тихим и освещённым свечами.",
+   "it": "Quando la luce svanisce, il beach club diventa caldo, quieto e illuminato dalle candele."
+  },
+  "sables.beverages": {
+   "dict": "t",
+   "en": "Beverages",
+   "de": "Getränke",
+   "zh": "饮品",
+   "ru": "Напитки",
+   "it": "Bevande"
+  },
+  "sables.desserts": {
+   "dict": "t",
+   "en": "Desserts",
+   "de": "Desserts",
+   "zh": "甜点",
+   "ru": "Десерты",
+   "it": "Dessert"
+  },
+  "sables.dinner-under-the-stars": {
+   "dict": "t",
+   "en": "Dinner under the stars",
+   "de": "Abendessen unter den Sternen",
+   "zh": "星空下的晚餐",
+   "ru": "Ужин под звёздами",
+   "it": "Cena sotto le stelle"
+  },
+  "sables.easy-bites-for-lazy-beach-days": {
+   "dict": "t",
+   "en": "Easy bites for lazy beach days.",
+   "de": "Leichte Snacks für entspannte Strandtage.",
+   "zh": "为悠闲海滩时光准备的轻松小食。",
+   "ru": "Лёгкие закуски для ленивых пляжных дней.",
+   "it": "Spuntini leggeri per pigre giornate in spiaggia."
+  },
+  "sables.fresh-coconuts-juices-and-mocktails": {
+   "dict": "t",
+   "en": "Fresh coconuts, juices and mocktails.",
+   "de": "Frische Kokosnüsse, Säfte und Mocktails.",
+   "zh": "新鲜椰子、果汁和无酒精鸡尾酒。",
+   "ru": "Свежие кокосы, соки и безалкогольные коктейли.",
+   "it": "Cocchi freschi, succhi e analcolici."
+  },
+  "sables.fresh-fish-island-curries-and-international-dish": {
+   "dict": "t",
+   "en": "Fresh fish, island curries and international dishes for lunch and dinner.",
+   "de": "Frischer Fisch, Inselcurrys und internationale Gerichte zum Mittag- und Abendessen.",
+   "zh": "午餐与晚餐提供鲜鱼、岛屿咖喱和国际菜肴。",
+   "ru": "Свежая рыба, островные карри и интернациональные блюда на обед и ужин.",
+   "it": "Pesce fresco, curry dell'isola e piatti internazionali per pranzo e cena."
+  },
+  "sables.kids-menu": {
+   "dict": "t",
+   "en": "Kids menu",
+   "de": "Kindermenü",
+   "zh": "儿童菜单",
+   "ru": "Детское меню",
+   "it": "Menu bambini"
+  },
+  "sables.light-snacks-and-burgers": {
+   "dict": "t",
+   "en": "Light snacks and burgers",
+   "de": "Snacks und Burger",
+   "zh": "小食与汉堡",
+   "ru": "Закуски и бургеры",
+   "it": "Snack leggeri e hamburger"
+  },
+  "sables.meals": {
+   "dict": "t",
+   "en": "Meals",
+   "de": "Hauptgerichte",
+   "zh": "主餐",
+   "ru": "Основные блюда",
+   "it": "Piatti principali"
+  },
+  "sables.mornings-start-with-coffee-afternoons-drift-by-w": {
+   "dict": "t",
+   "en": "Mornings start with coffee, afternoons drift by with fresh juices and light bites, and evenings end on the sand.",
+   "de": "Der Morgen beginnt mit Kaffee, der Nachmittag vergeht mit frischen Säften und kleinen Snacks, und der Abend klingt am Sand aus.",
+   "zh": "清晨从咖啡开始，午后伴着鲜榨果汁与轻食悠然而过，傍晚在沙滩上落幕。",
+   "ru": "Утро начинается с кофе, день проходит за свежими соками и лёгкими закусками, а вечер заканчивается на песке.",
+   "it": "Le mattine iniziano con il caffè, i pomeriggi scorrono tra succhi freschi e spuntini leggeri e le sere finiscono sulla sabbia."
+  },
+  "sables.the-menu": {
+   "dict": "t",
+   "en": "The menu",
+   "de": "Die Speisekarte",
+   "zh": "菜单",
+   "ru": "Меню",
+   "it": "Il menu"
+  },
+  "site.a-day-on-an-island-of-your-own-with-lunch-in-the": {
+   "dict": "t",
+   "en": "A day on an island of your own, with lunch in the shade of the palms. We help arrange the boat and the picnic, so you can swim, rest and enjoy a quiet stretch of sand.",
+   "de": "Ein Tag auf Ihrer eigenen Insel, mit Mittagessen im Schatten der Palmen. Wir helfen bei Boot und Picknick, damit Sie schwimmen, sich ausruhen und einen ruhigen Strandabschnitt genießen können.",
+   "zh": "在属于您自己的小岛上度过一天，在棕榈树荫下享用午餐。我们协助安排船只和野餐，让您尽情游泳、休憩，享受一片宁静沙滩。",
+   "ru": "День на собственном острове с обедом в тени пальм. Мы поможем организовать лодку и пикник, чтобы вы могли поплавать, отдохнуть и насладиться тихим участком пляжа.",
+   "it": "Una giornata su un'isola tutta per te, con pranzo all'ombra delle palme. Ti aiutiamo a organizzare barca e picnic, così potrai nuotare, riposare e godere di un tratto di spiaggia tranquillo."
+  },
+  "site.a-ribbon-of-white-sand-with-nothing-around-but-s": {
+   "dict": "t",
+   "en": "A ribbon of white sand with nothing around but sea and sky. Spend time on the sand, swim in the shallows and watch the light change over Ha Atoll.",
+   "de": "Ein Band aus weißem Sand, umgeben von nichts als Meer und Himmel. Verbringen Sie Zeit auf dem Sand, schwimmen Sie im flachen Wasser und sehen Sie zu, wie sich das Licht über dem Ha-Atoll verändert.",
+   "zh": "一条白色沙带，四周唯有大海与天空。在沙滩上小憩，在浅水中游泳，看光影在哈环礁上变幻。",
+   "ru": "Лента белого песка, вокруг — только море и небо. Проведите время на песке, поплавайте на мелководье и понаблюдайте, как меняется свет над атоллом Ха.",
+   "it": "Un nastro di sabbia bianca, circondato solo da mare e cielo. Trascorri del tempo sulla sabbia, nuota nelle acque basse e osserva la luce cambiare sull'atollo di Ha."
+  },
+  "site.barefoot-dinners-under-the-stars": {
+   "dict": "h",
+   "en": "Barefoot dinners under the <em>stars</em>",
+   "de": "Barfuß-Dinner unter <em>Sternen</em>",
+   "zh": "星空下的赤足<em>晚餐</em>",
+   "ru": "Ужины босиком под <em>звёздами</em>",
+   "it": "Cene a piedi nudi sotto le <em>stelle</em>"
+  },
+  "site.dinner-by-the-sea": {
+   "dict": "h",
+   "en": "Dinner by the sea",
+   "de": "Abendessen am <em>Meer</em>",
+   "zh": "海边<em>晚餐</em>",
+   "ru": "Ужин у <em>моря</em>",
+   "it": "Cena in riva al <em>mare</em>"
+  },
+  "site.dive-into-the-open-blue-and-explore-the-reefs-of": {
+   "dict": "t",
+   "en": "Dive into the open blue and explore the reefs of the north. Tell us your experience and we will help arrange the dive.",
+   "de": "Tauchen Sie ins offene Blau und erkunden Sie die Riffe des Nordens. Teilen Sie uns Ihre Erfahrung mit, und wir helfen bei der Organisation des Tauchgangs.",
+   "zh": "潜入蔚蓝大海，探索北部的珊瑚礁。告诉我们您的潜水经验，我们协助安排潜水行程。",
+   "ru": "Погрузитесь в открытую синеву и исследуйте рифы Севера. Расскажите о своём опыте, и мы поможем организовать погружение.",
+   "it": "Tuffati nel blu e esplora le barriere del nord. Raccontaci la tua esperienza e ti aiuteremo a organizzare l'immersione."
+  },
+  "site.glide-alongside-manta-rays-in-the-open-ocean-sig": {
+   "dict": "t",
+   "en": "Glide alongside manta rays in the open ocean. Sightings depend on the season and conditions, so we help plan the trip around them.",
+   "de": "Gleiten Sie im offenen Ozean neben Mantarochen. Sichtungen hängen von Saison und Bedingungen ab, daher planen wir die Fahrt entsprechend.",
+   "zh": "在广阔的海洋中与蝠鲼并肩滑行。能否看到取决于季节和海况，我们会据此规划行程。",
+   "ru": "Скользите рядом с мантами в открытом океане. Встречи зависят от сезона и условий, поэтому мы планируем поездку с их учётом.",
+   "it": "Scivola accanto alle mante nell'oceano aperto. Gli avvistamenti dipendono dalla stagione e dalle condizioni, quindi pianifichiamo l'uscita di conseguenza."
+  },
+  "site.meet-the-gentle-giant-of-the-indian-ocean-encoun": {
+   "dict": "t",
+   "en": "Meet the gentle giant of the Indian Ocean. Encounters depend on the season and the sea, so we help plan the trip and keep it respectful of the animal.",
+   "de": "Begegnen Sie dem sanften Riesen des Indischen Ozeans. Begegnungen hängen von Saison und Meer ab, daher planen wir die Fahrt und achten auf einen respektvollen Umgang mit dem Tier.",
+   "zh": "邂逅印度洋的温柔巨人。相遇与否取决于季节和海况，我们会协助规划行程，并以尊重动物为前提。",
+   "ru": "Встретьте мягкого гиганта Индийского океана. Встречи зависят от сезона и моря, поэтому мы планируем поездку и следим за бережным отношением к животному.",
+   "it": "Incontra il gentile gigante dell'Oceano Indiano. Gli incontri dipendono dalla stagione e dal mare, quindi pianifichiamo l'uscita nel rispetto dell'animale."
+  },
+  "site.next-photo": {
+   "dict": "t",
+   "en": "Next photo",
+   "de": "Nächstes Foto",
+   "zh": "下一张",
+   "ru": "Следующее фото",
+   "it": "Foto successiva"
+  },
+  "site.now-select-your-check-out-date": {
+   "dict": "t",
+   "en": "Now select your check-out date",
+   "de": "Wählen Sie nun das Abreisedatum",
+   "zh": "请选择退房日期",
+   "ru": "Теперь выберите дату выезда",
+   "it": "Ora seleziona la data di check-out"
+  },
+  "site.please-choose-your-check-in-and-check-out-dates": {
+   "dict": "t",
+   "en": "Please choose your check-in and check-out dates.",
+   "de": "Bitte wählen Sie An- und Abreisedatum.",
+   "zh": "请选择入住和退房日期。",
+   "ru": "Пожалуйста, выберите даты заезда и выезда.",
+   "it": "Scegli le date di check-in e check-out."
+  },
+  "site.previous-photo": {
+   "dict": "t",
+   "en": "Previous photo",
+   "de": "Vorheriges Foto",
+   "zh": "上一张",
+   "ru": "Предыдущее фото",
+   "it": "Foto precedente"
+  },
+  "site.service-charge-and-tgst": {
+   "dict": "t",
+   "en": "Service charge and TGST",
+   "de": "Servicegebühr und TGST",
+   "zh": "服务费及 TGST",
+   "ru": "Сервисный сбор и TGST",
+   "it": "Servizio e TGST"
+  },
+  "site.set-out-on-a-traditional-dhoni-at-golden-hour-as": {
+   "dict": "t",
+   "en": "Set out on a traditional dhoni at golden hour as dolphins play in the bow wave. Sightings depend on the day and the sea, so we help plan the timing around the weather and where dolphins have been seen.",
+   "de": "Fahren Sie zur goldenen Stunde auf einem traditionellen Dhoni hinaus, während Delfine in der Bugwelle spielen. Sichtungen hängen von Tag und Meer ab, daher planen wir den Zeitpunkt nach Wetter und den zuletzt gesichteten Delfinen.",
+   "zh": "黄金时刻乘传统多尼船出海，海豚在船头浪花中嬉戏。能否看到取决于当天的海况，因此我们会根据天气和海豚近期出没的位置来安排时间。",
+   "ru": "Выйдите в море на традиционной дхони в золотой час, пока дельфины играют в носовой волне. Встреча зависит от дня и моря, поэтому мы планируем время с учётом погоды и мест, где недавно видели дельфинов.",
+   "it": "Salpa su un tradizionale dhoni all'ora d'oro mentre i delfini giocano nell'onda di prua. Gli avvistamenti dipendono dal giorno e dal mare, quindi pianifichiamo gli orari in base al meteo e ai luoghi in cui sono stati visti."
+  },
+  "site.slip-into-warm-clear-water-above-coral-gardens-a": {
+   "dict": "t",
+   "en": "Slip into warm, clear water above coral gardens alive with reef fish. We help arrange the trip to a reef that suits the day and your comfort in the water.",
+   "de": "Gleiten Sie in warmes, klares Wasser über Korallengärten voller Riffische. Wir organisieren den Ausflug zu einem Riff, das zum Tag und zu Ihrem Wohlbefinden im Wasser passt.",
+   "zh": "滑入温暖清澈的海水，探访珊瑚花园，与热带鱼相伴。我们会协助安排适合当天海况、也让您在水中感到自在的珊瑚礁。",
+   "ru": "Погрузитесь в тёплую прозрачную воду над коралловыми садами, где кишат рифовые рыбы. Мы поможем выбрать риф, подходящий для дня и вашего уровня комфорта в воде.",
+   "it": "Immergiti in acque calde e limpide sopra giardini di corallo pieni di pesci di barriera. Ti aiutiamo a scegliere una barriera adatta alla giornata e al tuo comfort in acqua."
+  },
+  "stay.ten-bright-rooms-across-two-floors-with-natural": {
+   "dict": "t",
+   "en": "Ten bright rooms across two floors, with natural textures, cool air and the beach a short walk away.",
+   "de": "Zehn helle Zimmer auf zwei Etagen, mit natürlichen Materialien, angenehm kühler Luft und dem Strand nur einen kurzen Fußweg entfernt.",
+   "zh": "两层楼共十间明亮客房，天然质感、清凉空气，步行几分钟即可到达海滩。",
+   "ru": "Десять светлых номеров на двух этажах, натуральные материалы, прохладный воздух и пляж в нескольких минутах ходьбы.",
+   "it": "Dieci camere luminose su due piani, con materiali naturali, aria fresca e la spiaggia a pochi passi."
+  },
+  "stay.view-rooms": {
+   "dict": "t",
+   "en": "View rooms",
+   "de": "Zimmer ansehen",
+   "zh": "查看客房",
+   "ru": "Смотреть номера",
+   "it": "Vedi le camere"
+  },
+  "stay.your-island-home-in-the-north": {
+   "dict": "t",
+   "en": "Your island home in the north",
+   "de": "Ihr Inselzuhause im Norden",
+   "zh": "您在北部的海岛之家",
+   "ru": "Ваш островной дом на севере",
+   "it": "La tua casa sull'isola, al nord"
+  }
+ }
+}
